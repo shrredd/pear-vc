@@ -3,11 +3,16 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/png" href="img/pear-logo.png" />
     <title>Portfolio Companies | Pear VC</title>
     <meta
       name="description"
       content="Pear has seeded 200+ companies worth over $300 billion, including DoorDash, Gusto, Vanta, AppLovin, Dropbox, and more."
     />
+    <meta property="og:title" content="Portfolio Companies | Pear VC" />
+    <meta property="og:description" content="200+ companies worth over $300B, including DoorDash, Gusto, Vanta, AppLovin, and more." />
+    <meta property="og:image" content="img/hero/team-photo.jpg" />
+    <meta property="og:type" content="website" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -29,7 +34,7 @@
           <a href="companies.html" class="overline no-underline text-charcoal">Companies</a>
           <a href="team.html" class="overline no-underline hover:text-charcoal transition-colors">Team</a>
           <a href="how-we-help.html" class="overline no-underline hover:text-charcoal transition-colors">How We Help</a>
-          <a href="index.html#apply" class="btn-primary">Apply to PearX</a>
+          <a href="https://pear.vc/pearx-application/" class="btn-primary">Apply to PearX</a>
         </nav>
         <button
           class="md:hidden flex flex-col gap-1.5 p-2 -mr-2"
@@ -52,7 +57,7 @@
           <a href="companies.html" class="font-display text-4xl text-charcoal no-underline">Companies</a>
           <a href="team.html" class="font-display text-4xl text-charcoal no-underline">Team</a>
           <a href="how-we-help.html" class="font-display text-4xl text-charcoal no-underline">How We Help</a>
-          <a href="index.html#apply" class="btn-primary text-lg mt-4">Apply to PearX</a>
+          <a href="https://pear.vc/pearx-application/" class="btn-primary text-lg mt-4">Apply to PearX</a>
         </nav>
       </div>
     </header>
@@ -94,7 +99,7 @@
         <div class="max-w-7xl mx-auto px-6">
           <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4" id="company-grid" data-animate="fade-up">
             <!-- DoorDash -->
-            <article class="company-card bg-sand rounded-2xl p-6 flex flex-col items-center text-center transition-all hover:shadow-lg hover:-translate-y-1" data-category="featured consumer">
+            <article class="company-card cursor-pointer bg-sand rounded-2xl p-6 flex flex-col items-center text-center transition-all hover:shadow-lg hover:-translate-y-1" data-category="featured consumer" data-url="https://www.doordash.com">
               <div class="w-16 h-16 mb-4 flex items-center justify-center">
                 <img src="img/companies/doordash.svg" alt="DoorDash logo" class="max-w-full max-h-full object-contain" loading="lazy" />
               </div>
@@ -103,7 +108,7 @@
             </article>
 
             <!-- Gusto -->
-            <article class="company-card bg-sand rounded-2xl p-6 flex flex-col items-center text-center transition-all hover:shadow-lg hover:-translate-y-1" data-category="featured saas">
+            <article class="company-card cursor-pointer bg-sand rounded-2xl p-6 flex flex-col items-center text-center transition-all hover:shadow-lg hover:-translate-y-1" data-category="featured saas" data-url="https://www.gusto.com">
               <div class="w-16 h-16 mb-4 flex items-center justify-center">
                 <img src="img/companies/gusto.png" alt="Gusto logo" class="max-w-full max-h-full object-contain" loading="lazy" />
               </div>
@@ -112,7 +117,7 @@
             </article>
 
             <!-- Vanta -->
-            <article class="company-card bg-sand rounded-2xl p-6 flex flex-col items-center text-center transition-all hover:shadow-lg hover:-translate-y-1" data-category="featured saas">
+            <article class="company-card cursor-pointer bg-sand rounded-2xl p-6 flex flex-col items-center text-center transition-all hover:shadow-lg hover:-translate-y-1" data-category="featured saas" data-url="https://www.vanta.com">
               <div class="w-16 h-16 mb-4 flex items-center justify-center">
                 <img src="img/companies/vanta.svg" alt="Vanta logo" class="max-w-full max-h-full object-contain" loading="lazy" />
               </div>
@@ -121,7 +126,7 @@
             </article>
 
             <!-- AppLovin -->
-            <article class="company-card bg-sand rounded-2xl p-6 flex flex-col items-center text-center transition-all hover:shadow-lg hover:-translate-y-1" data-category="featured ai">
+            <article class="company-card cursor-pointer bg-sand rounded-2xl p-6 flex flex-col items-center text-center transition-all hover:shadow-lg hover:-translate-y-1" data-category="featured ai" data-url="https://www.applovin.com">
               <div class="w-16 h-16 mb-4 flex items-center justify-center">
                 <img src="img/companies/applovin.svg" alt="AppLovin logo" class="max-w-full max-h-full object-contain" loading="lazy" />
               </div>
@@ -130,7 +135,7 @@
             </article>
 
             <!-- Guardant Health -->
-            <article class="company-card bg-sand rounded-2xl p-6 flex flex-col items-center text-center transition-all hover:shadow-lg hover:-translate-y-1" data-category="featured healthcare">
+            <article class="company-card cursor-pointer bg-sand rounded-2xl p-6 flex flex-col items-center text-center transition-all hover:shadow-lg hover:-translate-y-1" data-category="featured healthcare" data-url="https://guardanthealth.com">
               <div class="w-16 h-16 mb-4 flex items-center justify-center">
                 <img src="img/companies/guardant.png" alt="Guardant Health logo" class="max-w-full max-h-full object-contain" loading="lazy" />
               </div>
@@ -139,7 +144,7 @@
             </article>
 
             <!-- Aurora Solar -->
-            <article class="company-card bg-sand rounded-2xl p-6 flex flex-col items-center text-center transition-all hover:shadow-lg hover:-translate-y-1" data-category="featured climate">
+            <article class="company-card cursor-pointer bg-sand rounded-2xl p-6 flex flex-col items-center text-center transition-all hover:shadow-lg hover:-translate-y-1" data-category="featured climate" data-url="https://www.aurorasolar.com">
               <div class="w-16 h-16 mb-4 flex items-center justify-center">
                 <img src="img/companies/aurora-solar.png" alt="Aurora Solar logo" class="max-w-full max-h-full object-contain" loading="lazy" />
               </div>
@@ -148,7 +153,7 @@
             </article>
 
             <!-- Branch -->
-            <article class="company-card bg-sand rounded-2xl p-6 flex flex-col items-center text-center transition-all hover:shadow-lg hover:-translate-y-1" data-category="featured fintech">
+            <article class="company-card cursor-pointer bg-sand rounded-2xl p-6 flex flex-col items-center text-center transition-all hover:shadow-lg hover:-translate-y-1" data-category="featured fintech" data-url="https://www.branchinsurance.com">
               <div class="w-16 h-16 mb-4 flex items-center justify-center">
                 <img src="img/companies/branch.png" alt="Branch logo" class="max-w-full max-h-full object-contain" loading="lazy" />
               </div>
@@ -157,7 +162,7 @@
             </article>
 
             <!-- SoundHound -->
-            <article class="company-card bg-sand rounded-2xl p-6 flex flex-col items-center text-center transition-all hover:shadow-lg hover:-translate-y-1" data-category="featured ai">
+            <article class="company-card cursor-pointer bg-sand rounded-2xl p-6 flex flex-col items-center text-center transition-all hover:shadow-lg hover:-translate-y-1" data-category="featured ai" data-url="https://www.soundhound.com">
               <div class="w-16 h-16 mb-4 flex items-center justify-center">
                 <img src="img/companies/soundhound.svg" alt="SoundHound logo" class="max-w-full max-h-full object-contain" loading="lazy" />
               </div>
@@ -166,7 +171,7 @@
             </article>
 
             <!-- WindBorne -->
-            <article class="company-card bg-sand rounded-2xl p-6 flex flex-col items-center text-center transition-all hover:shadow-lg hover:-translate-y-1" data-category="climate ai">
+            <article class="company-card cursor-pointer bg-sand rounded-2xl p-6 flex flex-col items-center text-center transition-all hover:shadow-lg hover:-translate-y-1" data-category="climate ai" data-url="https://windbornesystems.com">
               <div class="w-16 h-16 mb-4 flex items-center justify-center">
                 <img src="img/companies/windborne.svg" alt="WindBorne logo" class="max-w-full max-h-full object-contain" loading="lazy" />
               </div>
@@ -175,7 +180,7 @@
             </article>
 
             <!-- Affinity -->
-            <article class="company-card bg-sand rounded-2xl p-6 flex flex-col items-center text-center transition-all hover:shadow-lg hover:-translate-y-1" data-category="saas">
+            <article class="company-card cursor-pointer bg-sand rounded-2xl p-6 flex flex-col items-center text-center transition-all hover:shadow-lg hover:-translate-y-1" data-category="saas" data-url="https://www.affinity.co">
               <div class="w-16 h-16 mb-4 flex items-center justify-center">
                 <img src="img/companies/affinity.png" alt="Affinity logo" class="max-w-full max-h-full object-contain" loading="lazy" />
               </div>
@@ -184,7 +189,7 @@
             </article>
 
             <!-- Federato -->
-            <article class="company-card bg-sand rounded-2xl p-6 flex flex-col items-center text-center transition-all hover:shadow-lg hover:-translate-y-1" data-category="ai fintech">
+            <article class="company-card cursor-pointer bg-sand rounded-2xl p-6 flex flex-col items-center text-center transition-all hover:shadow-lg hover:-translate-y-1" data-category="ai fintech" data-url="https://www.federato.ai">
               <div class="w-16 h-16 mb-4 flex items-center justify-center">
                 <img src="img/companies/federato.png" alt="Federato logo" class="max-w-full max-h-full object-contain" loading="lazy" />
               </div>
@@ -193,7 +198,7 @@
             </article>
 
             <!-- BioAge -->
-            <article class="company-card bg-sand rounded-2xl p-6 flex flex-col items-center text-center transition-all hover:shadow-lg hover:-translate-y-1" data-category="healthcare">
+            <article class="company-card cursor-pointer bg-sand rounded-2xl p-6 flex flex-col items-center text-center transition-all hover:shadow-lg hover:-translate-y-1" data-category="healthcare" data-url="https://www.bioagelabs.com">
               <div class="w-16 h-16 mb-4 flex items-center justify-center">
                 <img src="img/companies/bioage.png" alt="BioAge Labs logo" class="max-w-full max-h-full object-contain" loading="lazy" />
               </div>
@@ -202,7 +207,7 @@
             </article>
 
             <!-- Viz.ai -->
-            <article class="company-card bg-sand rounded-2xl p-6 flex flex-col items-center text-center transition-all hover:shadow-lg hover:-translate-y-1" data-category="ai healthcare">
+            <article class="company-card cursor-pointer bg-sand rounded-2xl p-6 flex flex-col items-center text-center transition-all hover:shadow-lg hover:-translate-y-1" data-category="ai healthcare" data-url="https://www.viz.ai">
               <div class="w-16 h-16 mb-4 flex items-center justify-center">
                 <img src="img/companies/vizai.svg" alt="Viz.ai logo" class="max-w-full max-h-full object-contain" loading="lazy" />
               </div>
@@ -211,7 +216,7 @@
             </article>
 
             <!-- Cardless -->
-            <article class="company-card bg-sand rounded-2xl p-6 flex flex-col items-center text-center transition-all hover:shadow-lg hover:-translate-y-1" data-category="fintech">
+            <article class="company-card cursor-pointer bg-sand rounded-2xl p-6 flex flex-col items-center text-center transition-all hover:shadow-lg hover:-translate-y-1" data-category="fintech" data-url="https://www.cardless.com">
               <div class="w-16 h-16 mb-4 flex items-center justify-center">
                 <img src="img/companies/cardless.png" alt="Cardless logo" class="max-w-full max-h-full object-contain" loading="lazy" />
               </div>
@@ -220,7 +225,7 @@
             </article>
 
             <!-- Piston -->
-            <article class="company-card bg-sand rounded-2xl p-6 flex flex-col items-center text-center transition-all hover:shadow-lg hover:-translate-y-1" data-category="ai saas">
+            <article class="company-card cursor-pointer bg-sand rounded-2xl p-6 flex flex-col items-center text-center transition-all hover:shadow-lg hover:-translate-y-1" data-category="ai saas" data-url="https://www.piston.dev">
               <div class="w-16 h-16 mb-4 flex items-center justify-center">
                 <img src="img/companies/piston.svg" alt="Piston logo" class="max-w-full max-h-full object-contain" loading="lazy" />
               </div>
@@ -243,7 +248,7 @@
             We back founders at the earliest stage with hands-on support from operators who've built and scaled companies.
           </p>
           <div class="flex flex-wrap justify-center gap-4" data-animate="fade-up" data-delay="200">
-            <a href="index.html#apply" class="btn-primary">Apply to PearX</a>
+            <a href="https://pear.vc/pearx-application/" class="btn-primary">Apply to PearX</a>
           </div>
         </div>
       </section>
@@ -264,8 +269,12 @@
             <a href="team.html" class="text-caption text-sage no-underline hover:text-cream transition-colors">Team</a>
             <a href="how-we-help.html" class="text-caption text-sage no-underline hover:text-cream transition-colors">How We Help</a>
             <a href="fellows.html" class="text-caption text-sage no-underline hover:text-cream transition-colors">Fellows</a>
-            <a href="index.html#apply" class="text-caption text-sage no-underline hover:text-cream transition-colors">Apply</a>
+            <a href="https://pear.vc/pearx-application/" class="text-caption text-sage no-underline hover:text-cream transition-colors">Apply</a>
           </nav>
+          <p class="text-caption text-sage">
+            Stay updated on PearX, events, and portfolio news \&mdash;
+            <a href="mailto:founders@pear.vc?subject=Newsletter%20Signup" class="text-cream underline underline-offset-2 hover:text-pear transition-colors">subscribe</a>
+          </p>
           <p class="text-caption text-sage/60">&copy; 2026 Pear VC. From zero to one, and beyond.</p>
         </div>
       </div>
@@ -292,16 +301,24 @@
           tab.classList.add("bg-charcoal", "text-cream", "active");
           tab.setAttribute("aria-selected", "true");
 
-          // Filter cards
+          // Filter cards with animation
           cards.forEach((card) => {
             const categories = card.dataset.category.split(" ");
-            if (filter === "all" || categories.includes(filter)) {
+            const shouldShow = filter === "all" || categories.includes(filter);
+            if (shouldShow) {
               card.style.display = "";
+              requestAnimationFrame(() => card.classList.remove("filter-hide"));
             } else {
-              card.style.display = "none";
+              card.classList.add("filter-hide");
+              setTimeout(() => { card.style.display = "none"; }, 300);
             }
           });
         });
+      });
+
+      // ─── Company Card Links ───
+      document.querySelectorAll('.company-card[data-url]').forEach(card => {
+        card.addEventListener('click', () => window.open(card.dataset.url, '_blank'));
       });
     </script>
   </body>

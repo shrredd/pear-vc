@@ -3,11 +3,16 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/png" href="img/pear-logo.png" />
     <title>Female Founders Circle | Pear VC</title>
     <meta
       name="description"
       content="The Female Founders Circle is a free, 8-week program for technical female and nonbinary entrepreneurs building in AI. In-person in San Francisco."
     />
+    <meta property="og:title" content="Female Founders Circle | Pear VC" />
+    <meta property="og:description" content="A free, 8-week program for technical female and nonbinary entrepreneurs building in AI." />
+    <meta property="og:image" content="img/pearx/ffc.jpg" />
+    <meta property="og:type" content="website" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -29,7 +34,7 @@
           <a href="companies.html" class="overline no-underline hover:text-charcoal transition-colors">Companies</a>
           <a href="team.html" class="overline no-underline hover:text-charcoal transition-colors">Team</a>
           <a href="how-we-help.html" class="overline no-underline hover:text-charcoal transition-colors">How We Help</a>
-          <a href="index.html#apply" class="btn-primary">Apply to PearX</a>
+          <a href="https://pear.vc/pearx-application/" class="btn-primary">Apply to PearX</a>
         </nav>
         <button
           class="md:hidden flex flex-col gap-1.5 p-2 -mr-2"
@@ -52,7 +57,7 @@
           <a href="companies.html" class="font-display text-4xl text-charcoal no-underline">Companies</a>
           <a href="team.html" class="font-display text-4xl text-charcoal no-underline">Team</a>
           <a href="how-we-help.html" class="font-display text-4xl text-charcoal no-underline">How We Help</a>
-          <a href="index.html#apply" class="btn-primary text-lg mt-4">Apply to PearX</a>
+          <a href="https://pear.vc/pearx-application/" class="btn-primary text-lg mt-4">Apply to PearX</a>
         </nav>
       </div>
     </header>
@@ -77,7 +82,7 @@
                 ~30 per cohort, Wednesday evenings in Mission Bay, San Francisco.
               </p>
               <div class="flex flex-wrap items-center gap-4 mb-6" data-animate="fade-up" data-delay="300">
-                <a href="#apply" class="btn-primary">
+                <a href="https://pear.vc/pearx-application/" class="btn-primary">
                   Apply to FFC
                   <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
                     <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
@@ -86,16 +91,16 @@
                 <a href="pearx.html" class="btn-secondary">Learn about PearX</a>
               </div>
             </div>
-            <div class="lg:col-span-5 hidden lg:block" data-animate="fade-up" data-delay="200">
+            <div class="lg:col-span-5" data-animate="fade-up" data-delay="200">
               <div class="relative">
                 <div class="rounded-3xl overflow-hidden shadow-2xl photo-hover">
                   <img
                     src="img/pearx/ffc.jpg"
                     alt="Female Founders Circle community"
-                    class="w-full aspect-[4/5] object-cover"
+                    class="w-full aspect-[3/2] lg:aspect-[4/5] object-cover"
                   />
                 </div>
-                <div class="absolute -bottom-5 -left-6 bg-forest text-cream rounded-2xl p-4 shadow-xl">
+                <div class="absolute -bottom-4 left-4 lg:-bottom-5 lg:-left-6 bg-forest text-cream rounded-2xl p-4 shadow-xl">
                   <p class="font-display text-2xl">350+</p>
                   <p class="text-caption text-sage mt-0.5">Community members</p>
                 </div>
@@ -242,36 +247,66 @@
           </div>
 
           <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 lg:gap-6" data-animate="fade-up" data-delay="100">
-            <article class="bg-cream rounded-2xl p-6 lg:p-8 text-center transition-all hover:shadow-lg hover:-translate-y-1">
-              <p class="font-display text-xl lg:text-2xl text-charcoal mb-1">Lisa Su</p>
-              <p class="text-caption text-stone">CEO, AMD</p>
+            <article class="bg-cream rounded-2xl overflow-hidden transition-all hover:shadow-lg hover:-translate-y-1">
+              <div class="aspect-square overflow-hidden photo-hover">
+                <img src="img/speakers/lisa-su.jpg" alt="Lisa Su" class="w-full h-full object-cover" loading="lazy" />
+              </div>
+              <div class="p-4 lg:p-5 text-center">
+                <p class="font-display text-lg lg:text-xl text-charcoal mb-0.5">Lisa Su</p>
+                <p class="text-caption text-stone">CEO, AMD</p>
+              </div>
             </article>
-            <article class="bg-cream rounded-2xl p-6 lg:p-8 text-center transition-all hover:shadow-lg hover:-translate-y-1">
-              <p class="font-display text-xl lg:text-2xl text-charcoal mb-1">Niki Parmar</p>
-              <p class="text-caption text-stone">Co-Founder, Essential; Transformer paper co-author</p>
+            <article class="bg-cream rounded-2xl overflow-hidden transition-all hover:shadow-lg hover:-translate-y-1">
+              <div class="aspect-square overflow-hidden photo-hover">
+                <img src="img/speakers/niki-parmar.jpeg" alt="Niki Parmar" class="w-full h-full object-cover" loading="lazy" />
+              </div>
+              <div class="p-4 lg:p-5 text-center">
+                <p class="font-display text-lg lg:text-xl text-charcoal mb-0.5">Niki Parmar</p>
+                <p class="text-caption text-stone">Co-Founder, Essential; Transformer co-author</p>
+              </div>
             </article>
-            <article class="bg-cream rounded-2xl p-6 lg:p-8 text-center transition-all hover:shadow-lg hover:-translate-y-1">
-              <p class="font-display text-xl lg:text-2xl text-charcoal mb-1">May Habib</p>
-              <p class="text-caption text-stone">CEO/Founder, Writer</p>
+            <article class="bg-cream rounded-2xl overflow-hidden transition-all hover:shadow-lg hover:-translate-y-1">
+              <div class="aspect-square overflow-hidden photo-hover">
+                <img src="img/speakers/may-habib.jpeg" alt="May Habib" class="w-full h-full object-cover" loading="lazy" />
+              </div>
+              <div class="p-4 lg:p-5 text-center">
+                <p class="font-display text-lg lg:text-xl text-charcoal mb-0.5">May Habib</p>
+                <p class="text-caption text-stone">CEO/Founder, Writer</p>
+              </div>
             </article>
-            <article class="bg-cream rounded-2xl p-6 lg:p-8 text-center transition-all hover:shadow-lg hover:-translate-y-1">
-              <p class="font-display text-xl lg:text-2xl text-charcoal mb-1">Ami Vora</p>
-              <p class="text-caption text-stone">Head of Product, Anthropic</p>
+            <article class="bg-cream rounded-2xl overflow-hidden transition-all hover:shadow-lg hover:-translate-y-1">
+              <div class="aspect-square overflow-hidden photo-hover">
+                <img src="img/speakers/ami-vora.jpg" alt="Ami Vora" class="w-full h-full object-cover" loading="lazy" />
+              </div>
+              <div class="p-4 lg:p-5 text-center">
+                <p class="font-display text-lg lg:text-xl text-charcoal mb-0.5">Ami Vora</p>
+                <p class="text-caption text-stone">Head of Product, Anthropic</p>
+              </div>
             </article>
-            <article class="bg-cream rounded-2xl p-6 lg:p-8 text-center transition-all hover:shadow-lg hover:-translate-y-1">
-              <p class="font-display text-xl lg:text-2xl text-charcoal mb-1">Kate Ryder</p>
-              <p class="text-caption text-stone">CEO/Co-Founder, Maven Clinic</p>
+            <article class="bg-cream rounded-2xl overflow-hidden transition-all hover:shadow-lg hover:-translate-y-1">
+              <div class="aspect-square overflow-hidden photo-hover">
+                <img src="img/speakers/kate-ryder.jpg" alt="Kate Ryder" class="w-full h-full object-cover" loading="lazy" />
+              </div>
+              <div class="p-4 lg:p-5 text-center">
+                <p class="font-display text-lg lg:text-xl text-charcoal mb-0.5">Kate Ryder</p>
+                <p class="text-caption text-stone">CEO/Co-Founder, Maven Clinic</p>
+              </div>
             </article>
-            <article class="bg-cream rounded-2xl p-6 lg:p-8 text-center transition-all hover:shadow-lg hover:-translate-y-1">
-              <p class="font-display text-xl lg:text-2xl text-charcoal mb-1">Laura Wu</p>
+            <article class="bg-cream rounded-2xl p-6 lg:p-8 text-center transition-all hover:shadow-lg hover:-translate-y-1 flex flex-col justify-center">
+              <p class="font-display text-lg lg:text-xl text-charcoal mb-0.5">Laura Wu</p>
               <p class="text-caption text-stone">CEO/Co-Founder, Shippo</p>
             </article>
-            <article class="bg-cream rounded-2xl p-6 lg:p-8 text-center transition-all hover:shadow-lg hover:-translate-y-1">
-              <p class="font-display text-xl lg:text-2xl text-charcoal mb-1">Claire Hughes Johnson</p>
-              <p class="text-caption text-stone">Former COO, Stripe</p>
+            <article class="bg-cream rounded-2xl overflow-hidden transition-all hover:shadow-lg hover:-translate-y-1">
+              <div class="aspect-square overflow-hidden photo-hover">
+                <img src="img/speakers/claire-hughes-johnson.jpg" alt="Claire Hughes Johnson" class="w-full h-full object-cover" loading="lazy" />
+              </div>
+              <div class="p-4 lg:p-5 text-center">
+                <p class="font-display text-lg lg:text-xl text-charcoal mb-0.5">Claire Hughes Johnson</p>
+                <p class="text-caption text-stone">Former COO, Stripe</p>
+              </div>
             </article>
-            <article class="bg-cream rounded-2xl p-6 lg:p-8 text-center transition-all hover:shadow-lg hover:-translate-y-1">
-              <p class="font-display text-xl lg:text-2xl text-charcoal mb-1">Wei Deng</p>
+            <article class="bg-cream rounded-2xl p-6 lg:p-8 text-center transition-all hover:shadow-lg hover:-translate-y-1 flex flex-col justify-center">
+              <p class="font-display text-lg lg:text-xl text-charcoal mb-0.5">Wei Deng</p>
               <p class="text-caption text-stone">CEO/Co-Founder, Clipboard Health</p>
             </article>
           </div>
@@ -384,7 +419,7 @@
             the next cohort begins.
           </p>
           <div class="flex flex-wrap justify-center gap-4 mb-8" data-animate="fade-up" data-delay="300">
-            <a href="#" class="btn-primary">
+            <a href="https://pear.vc/pearx-application/" class="btn-primary">
               Apply to FFC
               <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
@@ -420,8 +455,12 @@
             <a href="team.html" class="text-caption text-sage no-underline hover:text-cream transition-colors">Team</a>
             <a href="how-we-help.html" class="text-caption text-sage no-underline hover:text-cream transition-colors">How We Help</a>
             <a href="fellows.html" class="text-caption text-sage no-underline hover:text-cream transition-colors">Fellows</a>
-            <a href="index.html#apply" class="text-caption text-sage no-underline hover:text-cream transition-colors">Apply</a>
+            <a href="https://pear.vc/pearx-application/" class="text-caption text-sage no-underline hover:text-cream transition-colors">Apply</a>
           </nav>
+          <p class="text-caption text-sage">
+            Stay updated on PearX, events, and portfolio news \&mdash;
+            <a href="mailto:founders@pear.vc?subject=Newsletter%20Signup" class="text-cream underline underline-offset-2 hover:text-pear transition-colors">subscribe</a>
+          </p>
           <p class="text-caption text-sage/60">&copy; 2026 Pear VC. From zero to one, and beyond.</p>
         </div>
       </div>

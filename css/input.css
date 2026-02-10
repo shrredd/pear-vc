@@ -222,12 +222,23 @@
   /* Press logo styling */
   .press-logo {
     filter: grayscale(100%);
-    opacity: 0.4;
+    opacity: 0.5;
     transition: all 0.3s ease;
   }
   .press-logo:hover {
     filter: grayscale(0%);
-    opacity: 0.8;
+    opacity: 1;
+  }
+
+  /* Filter tab animation for company/team grids */
+  .company-card,
+  .team-member {
+    transition: opacity 0.3s ease, transform 0.3s ease;
+  }
+  .company-card.filter-hide,
+  .team-member.filter-hide {
+    opacity: 0;
+    transform: scale(0.95);
   }
 }
 

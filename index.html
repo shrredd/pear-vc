@@ -3,11 +3,16 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/png" href="img/pear-logo.png" />
     <title>Pear VC | From Zero to One, and Beyond</title>
     <meta
       name="description"
       content="Pear is the most founder-embedded VC firm in the world. We help founders go from zero to their first million in revenue — and stay with them for the entire journey."
     />
+    <meta property="og:title" content="Pear VC | From Zero to One, and Beyond" />
+    <meta property="og:description" content="Pear is the most founder-embedded VC firm. We help founders go from zero to their first million in revenue." />
+    <meta property="og:image" content="img/hero/team-photo.jpg" />
+    <meta property="og:type" content="website" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -30,7 +35,7 @@
           <a href="companies.html" class="overline no-underline hover:text-charcoal transition-colors">Companies</a>
           <a href="team.html" class="overline no-underline hover:text-charcoal transition-colors">Team</a>
           <a href="how-we-help.html" class="overline no-underline hover:text-charcoal transition-colors">How We Help</a>
-          <a href="#apply" class="btn-primary">Apply to PearX</a>
+          <a href="https://pear.vc/pearx-application/" class="btn-primary">Apply to PearX</a>
         </nav>
 
         <button
@@ -55,7 +60,7 @@
           <a href="companies.html" class="font-display text-4xl text-charcoal no-underline">Companies</a>
           <a href="team.html" class="font-display text-4xl text-charcoal no-underline">Team</a>
           <a href="how-we-help.html" class="font-display text-4xl text-charcoal no-underline">How We Help</a>
-          <a href="#apply" class="btn-primary text-lg mt-4">Apply to PearX</a>
+          <a href="https://pear.vc/pearx-application/" class="btn-primary text-lg mt-4">Apply to PearX</a>
         </nav>
       </div>
     </header>
@@ -86,7 +91,7 @@
               </p>
 
               <div class="flex flex-wrap items-center gap-4 mb-8" data-animate="fade-up" data-delay="300">
-                <a href="#apply" class="btn-primary">
+                <a href="https://pear.vc/pearx-application/" class="btn-primary">
                   Apply to PearX S26
                   <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
                     <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
@@ -104,18 +109,18 @@
             </div>
 
             <!-- Right: Hero image -->
-            <div class="lg:col-span-5 hidden lg:block" data-animate="fade-up" data-delay="200">
+            <div class="lg:col-span-5" data-animate="fade-up" data-delay="200">
               <div class="relative">
                 <div class="rounded-3xl overflow-hidden shadow-2xl photo-hover">
                   <img
                     src="img/hero/team-photo.jpg"
                     alt="Pear VC team with founders"
-                    class="w-full aspect-[4/5] object-cover"
+                    class="w-full aspect-[3/2] lg:aspect-[4/5] object-cover"
                   />
                 </div>
                 <!-- Floating stat card -->
-                <div class="absolute -bottom-6 -left-8 bg-forest text-cream rounded-2xl p-5 shadow-xl">
-                  <p class="font-display text-3xl">$300B+</p>
+                <div class="absolute -bottom-4 left-4 lg:-bottom-6 lg:-left-8 bg-forest text-cream rounded-2xl p-4 lg:p-5 shadow-xl">
+                  <p class="font-display text-2xl lg:text-3xl">$300B+</p>
                   <p class="text-caption text-sage mt-1">Portfolio value</p>
                 </div>
               </div>
@@ -306,9 +311,54 @@
                     <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
                   </svg>
                 </a>
-                <a href="#apply" class="btn-outline-light">Apply now</a>
+                <a href="https://pear.vc/pearx-application/" class="btn-outline-light">Apply now</a>
               </div>
             </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══ HOW WE HELP ═══ -->
+      <section class="py-20 md:py-28 bg-sand/50">
+        <div class="max-w-7xl mx-auto px-6">
+          <div class="max-w-3xl mb-14" data-animate="fade-up">
+            <p class="overline mb-4">How we help</p>
+            <h2 class="text-display mb-4">
+              An operating team that's<br />
+              <span class="italic">as invested as you are.</span>
+            </h2>
+            <p class="text-body-lg text-stone leading-relaxed">
+              Pear isn't just capital. We embed a full operating team alongside every founder &mdash;
+              from recruiting to fundraising to go-to-market.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-2 lg:grid-cols-4 gap-6 mb-12" data-animate="fade-up" data-delay="100">
+            <div class="bg-cream rounded-2xl p-6 text-center">
+              <p class="stat-number text-pear-dark">175+</p>
+              <p class="text-caption text-stone mt-2">Hires placed for portfolio companies</p>
+            </div>
+            <div class="bg-cream rounded-2xl p-6 text-center">
+              <p class="stat-number">$16.9M</p>
+              <p class="text-caption text-stone mt-2">Avg Series A raised by PearX companies</p>
+            </div>
+            <div class="bg-cream rounded-2xl p-6 text-center">
+              <p class="stat-number">80%</p>
+              <p class="text-caption text-stone mt-2">Series A close rate for coached founders</p>
+            </div>
+            <div class="bg-cream rounded-2xl p-6 text-center">
+              <p class="stat-number">30K+</p>
+              <p class="text-caption text-stone mt-2">Sq ft of workspace at Pear Studio</p>
+            </div>
+          </div>
+
+          <div class="text-center" data-animate="fade-up" data-delay="200">
+            <a href="how-we-help.html" class="text-caption font-semibold text-charcoal no-underline hover:text-pine transition-colors inline-flex items-center gap-2">
+              See how we help founders
+              <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+              </svg>
+            </a>
           </div>
         </div>
       </section>
@@ -385,10 +435,10 @@
           <!-- Press logos -->
           <div class="mt-16 pt-12 border-t border-warm-gray" data-animate="fade-in" data-delay="200">
             <p class="overline mb-6">As featured in</p>
-            <div class="flex flex-wrap items-center gap-10">
-              <img src="img/press/forbes.png" alt="Forbes" class="h-6 press-logo" loading="lazy" />
-              <img src="img/press/wsj.png" alt="Wall Street Journal" class="h-7 press-logo" loading="lazy" />
-              <img src="img/press/axios.png" alt="Axios" class="h-6 press-logo" loading="lazy" />
+            <div class="flex flex-wrap items-center gap-12">
+              <img src="img/press/forbes.png" alt="Forbes" class="h-8 opacity-60 hover:opacity-100 transition-opacity" loading="lazy" />
+              <img src="img/press/wsj.png" alt="Wall Street Journal" class="h-9 opacity-60 hover:opacity-100 transition-opacity" loading="lazy" />
+              <img src="img/press/axios.png" alt="Axios" class="h-8 opacity-60 hover:opacity-100 transition-opacity" loading="lazy" />
             </div>
           </div>
         </div>
@@ -499,13 +549,13 @@
             </p>
 
             <div class="flex flex-wrap justify-center gap-4 mb-8" data-animate="fade-up" data-delay="300">
-              <a href="#" class="btn-primary">
+              <a href="https://pear.vc/pearx-application/" class="btn-primary">
                 Apply to PearX S26
                 <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
                   <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
                 </svg>
               </a>
-              <a href="#" class="btn-outline-light">Share your deck</a>
+              <a href="mailto:founders@pear.vc?subject=Deck%20Submission" class="btn-outline-light">Share your deck</a>
             </div>
 
             <div class="space-y-2" data-animate="fade-in" data-delay="400">
@@ -538,9 +588,13 @@
             <a href="team.html" class="text-caption text-sage no-underline hover:text-cream transition-colors">Team</a>
             <a href="how-we-help.html" class="text-caption text-sage no-underline hover:text-cream transition-colors">How We Help</a>
             <a href="fellows.html" class="text-caption text-sage no-underline hover:text-cream transition-colors">Fellows</a>
-            <a href="#apply" class="text-caption text-sage no-underline hover:text-cream transition-colors">Apply</a>
+            <a href="https://pear.vc/pearx-application/" class="text-caption text-sage no-underline hover:text-cream transition-colors">Apply</a>
           </nav>
 
+          <p class="text-caption text-sage">
+            Stay updated on PearX, events, and portfolio news \&mdash;
+            <a href="mailto:founders@pear.vc?subject=Newsletter%20Signup" class="text-cream underline underline-offset-2 hover:text-pear transition-colors">subscribe</a>
+          </p>
           <p class="text-caption text-sage/60">&copy; 2026 Pear VC. From zero to one, and beyond.</p>
         </div>
       </div>
