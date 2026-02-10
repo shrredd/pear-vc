@@ -1,5 +1,56 @@
 @import "tailwindcss";
 
+/* ─── Self-hosted Fonts ─── */
+@font-face {
+  font-family: "Financier Display";
+  src: url("../fonts/financier-display/financier-display-200-light.woff2") format("woff2");
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Financier Display";
+  src: url("../fonts/financier-display/financier-display-200-light-italic.woff2") format("woff2");
+  font-weight: 200;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Financier Display";
+  src: url("../fonts/financier-display/financier-display-400-normal.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Cera Pro";
+  src: url("../fonts/cera-pro/cera-pro-300-normal.woff2") format("woff2");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Cera Pro";
+  src: url("../fonts/cera-pro/cera-pro-400-normal.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Cera Pro";
+  src: url("../fonts/cera-pro/cera-pro-500-normal.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Cera Pro";
+  src: url("../fonts/cera-pro/cera-pro-700-normal.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
 /* ─── Design System ─── */
 @theme {
   --color-forest: #1a2e1a;
@@ -13,8 +64,8 @@
   --color-stone: #6b6560;
   --color-warm-gray: #e8e4dc;
 
-  --font-display: "Instrument Serif", Georgia, serif;
-  --font-body: "Inter", system-ui, -apple-system, sans-serif;
+  --font-display: "Financier Display", Georgia, serif;
+  --font-body: "Cera Pro", system-ui, -apple-system, sans-serif;
 
   --text-display-hero: clamp(3.2rem, 7vw, 6rem);
   --text-display: clamp(2.2rem, 4.5vw, 3.8rem);
