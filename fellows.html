@@ -1,0 +1,436 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pear Fellows | Pear VC</title>
+    <meta
+      name="description"
+      content="Pear Fellows is a selective VC apprenticeship for undergrad, MBA, and PhD students. Alumni include 40+ VCs at Sequoia, Lightspeed, and DST, and 25+ startup founders."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="dist/output.css" />
+  </head>
+
+  <body>
+    <!-- ═══ Navigation ═══ -->
+    <header class="site-header fixed top-0 left-0 right-0 z-50">
+      <div class="max-w-7xl mx-auto px-6 flex items-center justify-between h-18">
+        <a href="/" class="flex items-center gap-2 no-underline">
+          <img src="img/pear-logo.png" alt="Pear VC" class="h-8" />
+        </a>
+        <nav class="hidden md:flex items-center gap-8" aria-label="Primary">
+          <a href="pearx.html" class="overline no-underline hover:text-charcoal transition-colors">PearX</a>
+          <a href="companies.html" class="overline no-underline hover:text-charcoal transition-colors">Companies</a>
+          <a href="team.html" class="overline no-underline hover:text-charcoal transition-colors">Team</a>
+          <a href="how-we-help.html" class="overline no-underline hover:text-charcoal transition-colors">How We Help</a>
+          <a href="index.html#apply" class="btn-primary">Apply to PearX</a>
+        </nav>
+        <button
+          class="md:hidden flex flex-col gap-1.5 p-2 -mr-2"
+          id="menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+          aria-label="Toggle navigation menu"
+        >
+          <span class="block w-6 h-0.5 bg-charcoal transition-transform origin-center" id="bar1"></span>
+          <span class="block w-6 h-0.5 bg-charcoal transition-opacity" id="bar2"></span>
+          <span class="block w-6 h-0.5 bg-charcoal transition-transform origin-center" id="bar3"></span>
+        </button>
+      </div>
+      <div
+        id="mobile-menu"
+        class="fixed inset-0 top-18 bg-cream z-40 flex-col items-center justify-center gap-10 hidden"
+      >
+        <nav class="flex flex-col items-center gap-8 text-center">
+          <a href="pearx.html" class="font-display text-4xl text-charcoal no-underline">PearX</a>
+          <a href="companies.html" class="font-display text-4xl text-charcoal no-underline">Companies</a>
+          <a href="team.html" class="font-display text-4xl text-charcoal no-underline">Team</a>
+          <a href="how-we-help.html" class="font-display text-4xl text-charcoal no-underline">How We Help</a>
+          <a href="index.html#apply" class="btn-primary text-lg mt-4">Apply to PearX</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- ═══ HERO ═══ -->
+      <section class="pt-32 pb-20 md:pt-40 md:pb-28">
+        <div class="max-w-7xl mx-auto px-6">
+          <div class="grid lg:grid-cols-12 gap-12 items-center">
+            <div class="lg:col-span-7">
+              <p class="overline mb-6" data-animate="fade-up">Pear Fellows</p>
+              <h1 class="text-display-hero max-w-4xl mb-8" data-animate="fade-up" data-delay="100">
+                The launchpad for the next generation of
+                <span class="italic text-pine">founders and investors.</span>
+              </h1>
+              <p
+                class="text-body-lg text-stone max-w-xl mb-10 leading-relaxed"
+                data-animate="fade-up"
+                data-delay="200"
+              >
+                A selective apprenticeship for undergrad, MBA, and PhD students who want to learn
+                early-stage investing firsthand &mdash; and build the networks that last a career.
+              </p>
+              <div class="flex flex-wrap items-center gap-4" data-animate="fade-up" data-delay="300">
+                <a href="#apply" class="btn-primary">
+                  Apply to Pear Fellows
+                  <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+            <div class="lg:col-span-5 hidden lg:block" data-animate="fade-up" data-delay="200">
+              <div class="relative">
+                <div class="rounded-3xl overflow-hidden shadow-2xl photo-hover">
+                  <img
+                    src="img/fellows/fellows-group.jpg"
+                    alt="Pear Fellows cohort group photo"
+                    class="w-full aspect-[4/5] object-cover"
+                  />
+                </div>
+                <div class="absolute -bottom-5 -left-6 bg-forest text-cream rounded-2xl p-4 shadow-xl">
+                  <p class="font-display text-2xl">Since 2015</p>
+                  <p class="text-caption text-sage mt-0.5">10 years of fellows</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══ KEY STATS ═══ -->
+      <section class="py-16 bg-sand">
+        <div class="max-w-7xl mx-auto px-6">
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-4" data-animate="fade-up">
+            <div class="bg-cream rounded-2xl p-6 lg:p-8 text-center">
+              <p class="stat-number text-pear-dark">40+</p>
+              <p class="text-caption text-stone mt-2">Alumni became VCs at top firms</p>
+            </div>
+            <div class="bg-cream rounded-2xl p-6 lg:p-8 text-center">
+              <p class="stat-number">25+</p>
+              <p class="text-caption text-stone mt-2">Founded VC-backed startups</p>
+            </div>
+            <div class="bg-cream rounded-2xl p-6 lg:p-8 text-center">
+              <p class="stat-number">30+</p>
+              <p class="text-caption text-stone mt-2">Product leaders at high-growth companies</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══ WHAT FELLOWS DO ═══ -->
+      <section class="py-24 md:py-32">
+        <div class="max-w-7xl mx-auto px-6">
+          <div class="max-w-3xl mb-16" data-animate="fade-up">
+            <p class="overline mb-4">The program</p>
+            <h2 class="text-display mb-6">
+              Real venture,<br />
+              <span class="italic">not a simulation.</span>
+            </h2>
+          </div>
+
+          <div class="grid md:grid-cols-2 gap-6" data-animate="fade-up" data-delay="100">
+            <div class="flex gap-5 items-start bg-sand rounded-2xl p-8">
+              <div class="w-10 h-10 rounded-lg bg-pear/20 flex items-center justify-center shrink-0 mt-0.5">
+                <svg class="w-5 h-5 text-pear-dark" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 18.75a60.07 60.07 0 0115.797 2.101c.727.198 1.453-.342 1.453-1.096V18.75M3.75 4.5v.75A.75.75 0 013 6h-.75m0 0v-.375c0-.621.504-1.125 1.125-1.125H20.25M2.25 6v9m18-10.5v.75c0 .414.336.75.75.75h.75m-1.5-1.5h.375c.621 0 1.125.504 1.125 1.125v9.75c0 .621-.504 1.125-1.125 1.125h-.375m1.5-1.5H21a.75.75 0 00-.75.75v.75m0 0H3.75m0 0h-.375a1.125 1.125 0 01-1.125-1.125V15m1.5 1.5v-.75A.75.75 0 003 15h-.75M15 10.5a3 3 0 11-6 0 3 3 0 016 0zm3 0h.008v.008H18V10.5zm-12 0h.008v.008H6V10.5z" />
+                </svg>
+              </div>
+              <div>
+                <h3 class="text-heading mb-2">Direct deal flow access</h3>
+                <p class="text-body text-stone leading-relaxed">
+                  Work alongside Pear partners on real investment opportunities. Source, evaluate, and
+                  discuss live deals &mdash; not case studies.
+                </p>
+              </div>
+            </div>
+
+            <div class="flex gap-5 items-start bg-sand rounded-2xl p-8">
+              <div class="w-10 h-10 rounded-lg bg-pear/20 flex items-center justify-center shrink-0 mt-0.5">
+                <svg class="w-5 h-5 text-pear-dark" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M18 18.72a9.094 9.094 0 003.741-.479 3 3 0 00-4.682-2.72m.94 3.198l.001.031c0 .225-.012.447-.037.666A11.944 11.944 0 0112 21c-2.17 0-4.207-.576-5.963-1.584A6.062 6.062 0 016 18.719m12 0a5.971 5.971 0 00-.941-3.197m0 0A5.995 5.995 0 0012 12.75a5.995 5.995 0 00-5.058 2.772m0 0a3 3 0 00-4.681 2.72 8.986 8.986 0 003.74.477m.94-3.197a5.971 5.971 0 00-.94 3.197M15 6.75a3 3 0 11-6 0 3 3 0 016 0zm6 3a2.25 2.25 0 11-4.5 0 2.25 2.25 0 014.5 0zm-13.5 0a2.25 2.25 0 11-4.5 0 2.25 2.25 0 014.5 0z" />
+                </svg>
+              </div>
+              <div>
+                <h3 class="text-heading mb-2">Partner mentorship</h3>
+                <p class="text-body text-stone leading-relaxed">
+                  Group and one-on-one mentorship from Pear partners. Learn how decisions
+                  are made at the earliest stages of company building.
+                </p>
+              </div>
+            </div>
+
+            <div class="flex gap-5 items-start bg-sand rounded-2xl p-8">
+              <div class="w-10 h-10 rounded-lg bg-pear/20 flex items-center justify-center shrink-0 mt-0.5">
+                <svg class="w-5 h-5 text-pear-dark" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 14.25v-2.625a3.375 3.375 0 00-3.375-3.375h-1.5A1.125 1.125 0 0113.5 7.125v-1.5a3.375 3.375 0 00-3.375-3.375H8.25m5.231 13.481L15 17.25m-4.5-15H5.625c-.621 0-1.125.504-1.125 1.125v16.5c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 00-9-9zm3.75 11.625a2.625 2.625 0 11-5.25 0 2.625 2.625 0 015.25 0z" />
+                </svg>
+              </div>
+              <div>
+                <h3 class="text-heading mb-2">Due diligence &amp; thesis work</h3>
+                <p class="text-body text-stone leading-relaxed">
+                  Conduct company due diligence and develop sector-level investment theses.
+                  Build the analytical muscle that transfers to any career path.
+                </p>
+              </div>
+            </div>
+
+            <div class="flex gap-5 items-start bg-sand rounded-2xl p-8">
+              <div class="w-10 h-10 rounded-lg bg-pear/20 flex items-center justify-center shrink-0 mt-0.5">
+                <svg class="w-5 h-5 text-pear-dark" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 012.25-2.25h13.5A2.25 2.25 0 0121 7.5v11.25m-18 0A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75m-18 0v-7.5A2.25 2.25 0 015.25 9h13.5A2.25 2.25 0 0121 11.25v7.5" />
+                </svg>
+              </div>
+              <div>
+                <h3 class="text-heading mb-2">Campus events &amp; programming</h3>
+                <p class="text-body text-stone leading-relaxed">
+                  Organize and host events that connect student founders and operators with
+                  the Pear ecosystem. Build your campus presence.
+                </p>
+              </div>
+            </div>
+
+            <div class="flex gap-5 items-start bg-sand rounded-2xl p-8">
+              <div class="w-10 h-10 rounded-lg bg-pear/20 flex items-center justify-center shrink-0 mt-0.5">
+                <svg class="w-5 h-5 text-pear-dark" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 21h19.5m-18-18v18m10.5-18v18m6-13.5V21M6.75 6.75h.75m-.75 3h.75m-.75 3h.75m3-6h.75m-.75 3h.75m-.75 3h.75M6.75 21v-3.375c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21M3 3h12m-.75 4.5H21m-3.75 3.75h.008v.008h-.008v-.008zm0 3h.008v.008h-.008v-.008zm0 3h.008v.008h-.008v-.008z" />
+                </svg>
+              </div>
+              <div>
+                <h3 class="text-heading mb-2">Pear Studio membership</h3>
+                <p class="text-body text-stone leading-relaxed">
+                  Full access to Pear Studio &mdash; workspace, community, and the founders and
+                  investors who make up the Pear network.
+                </p>
+              </div>
+            </div>
+
+            <div class="flex gap-5 items-start bg-sand rounded-2xl p-8">
+              <div class="w-10 h-10 rounded-lg bg-pear/20 flex items-center justify-center shrink-0 mt-0.5">
+                <svg class="w-5 h-5 text-pear-dark" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M4.26 10.147a60.438 60.438 0 00-.491 6.347A48.62 48.62 0 0112 20.904a48.62 48.62 0 018.232-4.41 60.46 60.46 0 00-.491-6.347m-15.482 0a50.636 50.636 0 00-2.658-.813A59.906 59.906 0 0112 3.493a59.903 59.903 0 0110.399 5.84c-.896.248-1.783.52-2.658.814m-15.482 0A50.717 50.717 0 0112 13.489a50.702 50.702 0 017.74-3.342M6.75 15a.75.75 0 100-1.5.75.75 0 000 1.5zm0 0v-3.675A55.378 55.378 0 0112 8.443m-7.007 11.55A5.981 5.981 0 006.75 15.75v-1.5" />
+                </svg>
+              </div>
+              <div>
+                <h3 class="text-heading mb-2">Educational curriculum</h3>
+                <p class="text-body text-stone leading-relaxed">
+                  Virtual sessions covering venture fundamentals, market mapping, portfolio
+                  construction, and the craft of early-stage investing.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══ WHERE FELLOWS END UP ═══ -->
+      <section class="py-24 md:py-32 bg-sand">
+        <div class="max-w-7xl mx-auto px-6">
+          <div class="max-w-3xl mb-16" data-animate="fade-up">
+            <p class="overline mb-4">Alumni outcomes</p>
+            <h2 class="text-display mb-6">
+              Where Pear Fellows<br />
+              <span class="italic">go next.</span>
+            </h2>
+          </div>
+
+          <div class="grid md:grid-cols-2 gap-8 lg:gap-12" data-animate="fade-up" data-delay="100">
+            <!-- In Venture -->
+            <div class="bg-cream rounded-2xl p-8 lg:p-10">
+              <div class="flex items-center gap-3 mb-8">
+                <div class="w-10 h-10 rounded-lg bg-pear/20 flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5 text-pear-dark" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M3 13.125C3 12.504 3.504 12 4.125 12h2.25c.621 0 1.125.504 1.125 1.125v6.75C7.5 20.496 6.996 21 6.375 21h-2.25A1.125 1.125 0 013 19.875v-6.75zM9.75 8.625c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125v11.25c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 01-1.125-1.125V8.625zM16.5 4.125c0-.621.504-1.125 1.125-1.125h2.25C20.496 3 21 3.504 21 4.125v15.75c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 01-1.125-1.125V4.125z" />
+                  </svg>
+                </div>
+                <h3 class="text-heading">In Venture</h3>
+              </div>
+              <div class="space-y-4">
+                <div class="flex justify-between items-baseline pb-4 border-b border-warm-gray">
+                  <p class="text-body font-semibold text-charcoal">Nicole Quinn</p>
+                  <p class="text-caption text-stone">Lightspeed</p>
+                </div>
+                <div class="flex justify-between items-baseline pb-4 border-b border-warm-gray">
+                  <p class="text-body font-semibold text-charcoal">Anoushka Vaswani</p>
+                  <p class="text-caption text-stone">Lightspeed</p>
+                </div>
+                <div class="flex justify-between items-baseline pb-4 border-b border-warm-gray">
+                  <p class="text-body font-semibold text-charcoal">Galym Imanbayev</p>
+                  <p class="text-caption text-stone">Lightspeed</p>
+                </div>
+                <div class="flex justify-between items-baseline pb-4 border-b border-warm-gray">
+                  <p class="text-body font-semibold text-charcoal">Ian Taylor</p>
+                  <p class="text-caption text-stone">Sequoia Capital</p>
+                </div>
+                <div class="flex justify-between items-baseline pb-4 border-b border-warm-gray">
+                  <p class="text-body font-semibold text-charcoal">Ibrahim Alsuwaidi</p>
+                  <p class="text-caption text-stone">DCM</p>
+                </div>
+                <div class="flex justify-between items-baseline pb-4 border-b border-warm-gray">
+                  <p class="text-body font-semibold text-charcoal">Sam Rosen</p>
+                  <p class="text-caption text-stone">GIC</p>
+                </div>
+                <div class="flex justify-between items-baseline pb-4 border-b border-warm-gray">
+                  <p class="text-body font-semibold text-charcoal">Jennifer Ngai</p>
+                  <p class="text-caption text-stone">DST Global</p>
+                </div>
+                <p class="text-caption text-stone pt-2 italic">
+                  Additional alumni at A16Z, Khosla Ventures, and more.
+                </p>
+              </div>
+            </div>
+
+            <!-- Building Companies -->
+            <div class="bg-cream rounded-2xl p-8 lg:p-10">
+              <div class="flex items-center gap-3 mb-8">
+                <div class="w-10 h-10 rounded-lg bg-pear/20 flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5 text-pear-dark" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M15.59 14.37a6 6 0 01-5.84 7.38v-4.8m5.84-2.58a14.98 14.98 0 006.16-12.12A14.98 14.98 0 009.631 8.41m5.96 5.96a14.926 14.926 0 01-5.841 2.58m-.119-8.54a6 6 0 00-7.381 5.84h4.8m2.581-5.84a14.927 14.927 0 00-2.58 5.84m2.699 2.7c-.103.021-.207.041-.311.06a15.09 15.09 0 01-2.448-2.448 14.9 14.9 0 01.06-.312m-2.24 2.39a4.493 4.493 0 00-1.757 4.306 4.493 4.493 0 004.306-1.758M16.5 9a1.5 1.5 0 11-3 0 1.5 1.5 0 013 0z" />
+                  </svg>
+                </div>
+                <h3 class="text-heading">Building Companies</h3>
+              </div>
+              <div>
+                <p class="font-display text-5xl lg:text-6xl text-charcoal mb-4">25+</p>
+                <p class="text-body-lg text-stone leading-relaxed mb-6">
+                  Pear Fellows alumni have gone on to found VC-backed startups across enterprise
+                  software, AI, fintech, healthcare, and consumer.
+                </p>
+                <p class="text-body text-stone leading-relaxed">
+                  The network, pattern recognition, and founder relationships built during the
+                  fellowship give alumni a lasting edge when they decide to build.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══ WHO SHOULD APPLY ═══ -->
+      <section class="py-24 md:py-32">
+        <div class="max-w-7xl mx-auto px-6">
+          <div class="grid lg:grid-cols-2 gap-12 lg:gap-20 items-start">
+            <div data-animate="fade-up">
+              <p class="overline mb-4">Who should apply</p>
+              <h2 class="text-display mb-6">
+                Curious, connected,<br />
+                <span class="italic">and ready to learn.</span>
+              </h2>
+              <p class="text-body-lg text-stone leading-relaxed mb-8">
+                Pear Fellows is open to undergrad, MBA, and PhD students at any university.
+                We look for people who are proactive, deeply networked in entrepreneurial
+                communities, and bring genuine expertise in an industry or domain.
+              </p>
+              <div class="space-y-4">
+                <div class="flex items-start gap-3">
+                  <svg class="w-5 h-5 text-pear-dark shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                  </svg>
+                  <p class="text-body text-stone">Currently enrolled undergrad, MBA, or PhD student</p>
+                </div>
+                <div class="flex items-start gap-3">
+                  <svg class="w-5 h-5 text-pear-dark shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                  </svg>
+                  <p class="text-body text-stone">Proactive and self-directed &mdash; you don't wait to be told what to do</p>
+                </div>
+                <div class="flex items-start gap-3">
+                  <svg class="w-5 h-5 text-pear-dark shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                  </svg>
+                  <p class="text-body text-stone">Strong entrepreneurial networks on campus or in industry</p>
+                </div>
+                <div class="flex items-start gap-3">
+                  <svg class="w-5 h-5 text-pear-dark shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                  </svg>
+                  <p class="text-body text-stone">Deep expertise or genuine curiosity in a specific sector</p>
+                </div>
+              </div>
+            </div>
+
+            <div data-animate="fade-up" data-delay="150">
+              <blockquote class="bg-sand rounded-2xl p-8 lg:p-10">
+                <svg class="w-8 h-8 text-pear-dark/30 mb-4" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z" />
+                </svg>
+                <p class="font-display text-xl lg:text-2xl text-charcoal leading-snug mb-6">
+                  Pear's Partners are generous with their time and genuinely invested in each
+                  Fellow's growth. It's rare to find that kind of access as a student.
+                </p>
+                <footer>
+                  <p class="text-caption font-semibold text-charcoal">Stanford GSB Fellow</p>
+                  <p class="text-caption text-stone">Pear Fellows Alumni</p>
+                </footer>
+              </blockquote>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══ APPLY CTA ═══ -->
+      <section class="bg-forest text-cream py-24 md:py-32 relative overflow-hidden" id="apply">
+        <div class="absolute inset-0 bg-gradient-to-br from-forest via-forest to-pine opacity-80"></div>
+        <div class="max-w-7xl mx-auto px-6 text-center relative z-10">
+          <p class="overline-light mb-5" data-animate="fade-up">Join the fellowship</p>
+          <h2 class="text-display-hero text-cream mb-6 max-w-3xl mx-auto" data-animate="fade-up" data-delay="100">
+            Ready to start?
+          </h2>
+          <p
+            class="text-body-lg text-sage max-w-xl mx-auto mb-10 leading-relaxed"
+            data-animate="fade-up"
+            data-delay="200"
+          >
+            Applications open annually. Whether you're exploring venture for the first time or
+            ready to build your own company, Pear Fellows is where it begins.
+          </p>
+          <div class="flex flex-wrap justify-center gap-4 mb-8" data-animate="fade-up" data-delay="300">
+            <a href="#" class="btn-primary">
+              Apply to Pear Fellows
+              <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+              </svg>
+            </a>
+          </div>
+          <div class="space-y-2" data-animate="fade-in" data-delay="400">
+            <p class="text-caption text-sage">
+              Questions? Reach us at
+              <a href="mailto:founders@pear.vc" class="text-cream underline underline-offset-2 hover:text-pear transition-colors">founders@pear.vc</a>
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ═══ Footer ═══ -->
+    <footer class="bg-forest text-sage border-t border-pine">
+      <div class="max-w-7xl mx-auto px-6 py-12">
+        <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-8">
+          <div>
+            <img src="img/pear-logo-footer.svg" alt="Pear VC" class="h-6 mb-2" />
+            <p class="text-caption text-sage">San Francisco & Menlo Park</p>
+          </div>
+          <nav class="flex flex-wrap gap-6" aria-label="Footer">
+            <a href="pearx.html" class="text-caption text-sage no-underline hover:text-cream transition-colors">PearX</a>
+            <a href="ffc.html" class="text-caption text-sage no-underline hover:text-cream transition-colors">FFC</a>
+            <a href="companies.html" class="text-caption text-sage no-underline hover:text-cream transition-colors">Companies</a>
+            <a href="team.html" class="text-caption text-sage no-underline hover:text-cream transition-colors">Team</a>
+            <a href="how-we-help.html" class="text-caption text-sage no-underline hover:text-cream transition-colors">How We Help</a>
+            <a href="fellows.html" class="text-caption text-sage no-underline hover:text-cream transition-colors">Fellows</a>
+            <a href="index.html#apply" class="text-caption text-sage no-underline hover:text-cream transition-colors">Apply</a>
+          </nav>
+          <p class="text-caption text-sage/60">&copy; 2026 Pear VC. From zero to one, and beyond.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/animations.js"></script>
+  </body>
+</html>
