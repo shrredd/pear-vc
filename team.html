@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Team | Pear VC</title>
+    <meta
+      name="description"
+      content="Meet the Pear VC team. Founders-and-operators turned investors, with experience founding 13+ companies and investing in startups valued over $300 billion."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="dist/output.css" />
+  </head>
+
+  <body>
+    <!-- ═══ Navigation ═══ -->
+    <header class="site-header fixed top-0 left-0 right-0 z-50">
+      <div class="max-w-7xl mx-auto px-6 flex items-center justify-between h-18">
+        <a href="/" class="flex items-center gap-2 no-underline">
+          <img src="img/pear-logo.png" alt="Pear VC" class="h-8" />
+        </a>
+        <nav class="hidden md:flex items-center gap-8" aria-label="Primary">
+          <a href="pearx.html" class="overline no-underline hover:text-charcoal transition-colors">PearX</a>
+          <a href="companies.html" class="overline no-underline hover:text-charcoal transition-colors">Companies</a>
+          <a href="team.html" class="overline no-underline text-charcoal">Team</a>
+          <a href="index.html#apply" class="btn-primary">Apply to PearX</a>
+        </nav>
+        <button
+          class="md:hidden flex flex-col gap-1.5 p-2 -mr-2"
+          id="menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+          aria-label="Toggle navigation menu"
+        >
+          <span class="block w-6 h-0.5 bg-charcoal transition-transform origin-center" id="bar1"></span>
+          <span class="block w-6 h-0.5 bg-charcoal transition-opacity" id="bar2"></span>
+          <span class="block w-6 h-0.5 bg-charcoal transition-transform origin-center" id="bar3"></span>
+        </button>
+      </div>
+      <div
+        id="mobile-menu"
+        class="fixed inset-0 top-18 bg-cream z-40 flex-col items-center justify-center gap-10 hidden"
+      >
+        <nav class="flex flex-col items-center gap-8 text-center">
+          <a href="pearx.html" class="font-display text-4xl text-charcoal no-underline">PearX</a>
+          <a href="companies.html" class="font-display text-4xl text-charcoal no-underline">Companies</a>
+          <a href="team.html" class="font-display text-4xl text-charcoal no-underline">Team</a>
+          <a href="index.html#apply" class="btn-primary text-lg mt-4">Apply to PearX</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- ═══ Hero ═══ -->
+      <section class="pt-32 pb-16 md:pt-40 md:pb-20">
+        <div class="max-w-7xl mx-auto px-6">
+          <p class="overline mb-6" data-animate="fade-up">Our team</p>
+          <h1 class="text-display-hero max-w-4xl mb-8" data-animate="fade-up" data-delay="100">
+            Investors who've been<br />
+            <span class="italic">in the founder's seat.</span>
+          </h1>
+          <p class="text-body-lg text-stone max-w-2xl leading-relaxed" data-animate="fade-up" data-delay="200">
+            Every Pear partner was an operator first. Our team has collectively started 13 companies, with exits to Cisco, Instacart, and
+            Medium. We bring firsthand operating experience to every founder we back.
+          </p>
+        </div>
+      </section>
+
+      <!-- ═══ Filter Tabs ═══ -->
+      <section class="border-b border-warm-gray">
+        <div class="max-w-7xl mx-auto px-6">
+          <div class="flex flex-wrap gap-2 py-4" role="tablist" aria-label="Filter team by role" id="team-filter-tabs">
+            <button role="tab" aria-selected="true" class="team-filter-tab active overline px-4 py-2 rounded-full bg-charcoal text-cream transition-colors" data-filter="all">Everyone</button>
+            <button role="tab" aria-selected="false" class="team-filter-tab overline px-4 py-2 rounded-full bg-sand text-stone hover:bg-charcoal hover:text-cream transition-colors" data-filter="investor">Investors</button>
+            <button role="tab" aria-selected="false" class="team-filter-tab overline px-4 py-2 rounded-full bg-sand text-stone hover:bg-charcoal hover:text-cream transition-colors" data-filter="operator">Operators</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══ Founding Partners (Featured) ═══ -->
+      <section class="py-16 md:py-24">
+        <div class="max-w-7xl mx-auto px-6">
+          <p class="overline mb-8" data-animate="fade-up">Founding Partners</p>
+          <div class="grid md:grid-cols-2 gap-8 mb-16" data-animate="fade-up" data-delay="100">
+            <!-- Mar -->
+            <article class="team-member group bg-sand rounded-2xl p-6 lg:p-8 flex gap-6 items-start" data-role="investor">
+              <div class="w-28 h-28 shrink-0 rounded-2xl overflow-hidden photo-hover">
+                <img src="img/team/mar-hershenson.jpg" alt="Mar Hershenson" class="w-full h-full object-cover" loading="lazy" />
+              </div>
+              <div>
+                <h3 class="text-heading mb-1">Mar Hershenson</h3>
+                <p class="text-caption text-stone mb-3">Founding Managing Partner</p>
+                <p class="text-body text-stone leading-relaxed">
+                  Focused on founder development, product strategy, and company-building fundamentals.
+                  Previously founded three companies with experience across hardware and software.
+                </p>
+              </div>
+            </article>
+
+            <!-- Pejman -->
+            <article class="team-member group bg-sand rounded-2xl p-6 lg:p-8 flex gap-6 items-start" data-role="investor">
+              <div class="w-28 h-28 shrink-0 rounded-2xl overflow-hidden photo-hover">
+                <img src="img/team/pejman-nozad.jpg" alt="Pejman Nozad" class="w-full h-full object-cover" loading="lazy" />
+              </div>
+              <div>
+                <h3 class="text-heading mb-1">Pejman Nozad</h3>
+                <p class="text-caption text-stone mb-3">Founding Managing Partner</p>
+                <p class="text-body text-stone leading-relaxed">
+                  Known for identifying category-defining founders at the earliest stages. Named to
+                  the Forbes Midas List from 2021 to 2024.
+                </p>
+              </div>
+            </article>
+          </div>
+
+          <!-- ═══ Partners ═══ -->
+          <p class="overline mb-8" data-animate="fade-up">Partners</p>
+          <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 mb-16" data-animate="fade-up" data-delay="100">
+            <article class="team-member text-center group" data-role="investor">
+              <div class="w-32 h-32 mx-auto mb-4 rounded-2xl overflow-hidden photo-hover">
+                <img src="img/team/ajay-kamat.jpg" alt="Ajay Kamat" class="w-full h-full object-cover" loading="lazy" />
+              </div>
+              <h3 class="font-semibold text-charcoal">Ajay Kamat</h3>
+              <p class="text-caption text-stone">Partner</p>
+            </article>
+
+            <article class="team-member text-center group" data-role="investor">
+              <div class="w-32 h-32 mx-auto mb-4 rounded-2xl overflow-hidden photo-hover">
+                <img src="img/team/arash-afrakhteh.jpg" alt="Arash Afrakhteh" class="w-full h-full object-cover" loading="lazy" />
+              </div>
+              <h3 class="font-semibold text-charcoal">Arash Afrakhteh</h3>
+              <p class="text-caption text-stone">Partner</p>
+            </article>
+
+            <article class="team-member text-center group" data-role="investor">
+              <div class="w-32 h-32 mx-auto mb-4 rounded-2xl overflow-hidden photo-hover">
+                <img src="img/team/eddie-eltoukhy.jpg" alt="Eddie Eltoukhy" class="w-full h-full object-cover" loading="lazy" />
+              </div>
+              <h3 class="font-semibold text-charcoal">Eddie Eltoukhy</h3>
+              <p class="text-caption text-stone">Partner</p>
+            </article>
+
+            <article class="team-member text-center group" data-role="investor">
+              <div class="w-32 h-32 mx-auto mb-4 rounded-2xl overflow-hidden photo-hover">
+                <img src="img/team/harris-stolzenberg.png" alt="Harris Stolzenberg" class="w-full h-full object-cover" loading="lazy" />
+              </div>
+              <h3 class="font-semibold text-charcoal">Harris Stolzenberg</h3>
+              <p class="text-caption text-stone">Partner</p>
+            </article>
+
+            <article class="team-member text-center group" data-role="investor">
+              <div class="w-32 h-32 mx-auto mb-4 rounded-2xl overflow-hidden photo-hover">
+                <img src="img/team/kathleen-estreich.png" alt="Kathleen Estreich" class="w-full h-full object-cover" loading="lazy" />
+              </div>
+              <h3 class="font-semibold text-charcoal">Kathleen Estreich</h3>
+              <p class="text-caption text-stone">Partner</p>
+            </article>
+
+            <article class="team-member text-center group" data-role="investor">
+              <div class="w-32 h-32 mx-auto mb-4 rounded-2xl overflow-hidden photo-hover">
+                <img src="img/team/khalil-fuller.png" alt="Khalil Fuller" class="w-full h-full object-cover" loading="lazy" />
+              </div>
+              <h3 class="font-semibold text-charcoal">Khalil Fuller</h3>
+              <p class="text-caption text-stone">Partner & Head of Dorm</p>
+            </article>
+
+            <article class="team-member text-center group" data-role="investor">
+              <div class="w-32 h-32 mx-auto mb-4 rounded-2xl overflow-hidden photo-hover">
+                <img src="img/team/pepe-agell.jpg" alt="Pepe Agell" class="w-full h-full object-cover" loading="lazy" />
+              </div>
+              <h3 class="font-semibold text-charcoal">Pepe Agell</h3>
+              <p class="text-caption text-stone">Partner</p>
+            </article>
+
+            <article class="team-member text-center group" data-role="investor">
+              <div class="w-32 h-32 mx-auto mb-4 rounded-2xl overflow-hidden photo-hover">
+                <img src="img/team/ryan-sells.png" alt="Ryan Sells" class="w-full h-full object-cover" loading="lazy" />
+              </div>
+              <h3 class="font-semibold text-charcoal">Ryan Sells</h3>
+              <p class="text-caption text-stone">Partner</p>
+            </article>
+
+            <article class="team-member text-center group" data-role="investor">
+              <div class="w-32 h-32 mx-auto mb-4 rounded-2xl overflow-hidden photo-hover">
+                <img src="img/team/shravan-reddy.png" alt="Shravan Reddy" class="w-full h-full object-cover" loading="lazy" />
+              </div>
+              <h3 class="font-semibold text-charcoal">Shravan Reddy</h3>
+              <p class="text-caption text-stone">Partner</p>
+            </article>
+
+            <article class="team-member text-center group" data-role="investor">
+              <div class="w-32 h-32 mx-auto mb-4 rounded-2xl overflow-hidden photo-hover">
+                <img src="img/team/warren-shaeffer.png" alt="Warren Shaeffer" class="w-full h-full object-cover" loading="lazy" />
+              </div>
+              <h3 class="font-semibold text-charcoal">Warren Shaeffer</h3>
+              <p class="text-caption text-stone">Partner</p>
+            </article>
+
+            <article class="team-member text-center group" data-role="investor">
+              <div class="w-32 h-32 mx-auto mb-4 rounded-2xl overflow-hidden photo-hover">
+                <img src="img/team/annie-ta.png" alt="Annie Ta" class="w-full h-full object-cover" loading="lazy" />
+              </div>
+              <h3 class="font-semibold text-charcoal">Annie Ta</h3>
+              <p class="text-caption text-stone">Partner & Head of Founder Ecosystem</p>
+            </article>
+          </div>
+
+          <!-- ═══ Operations & Talent ═══ -->
+          <p class="overline mb-8" data-animate="fade-up">Operations & Talent</p>
+          <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6" data-animate="fade-up" data-delay="100">
+            <article class="team-member text-center group" data-role="operator">
+              <div class="w-32 h-32 mx-auto mb-4 rounded-2xl overflow-hidden photo-hover">
+                <img src="img/team/hannah-berke.png" alt="Hannah Berke" class="w-full h-full object-cover" loading="lazy" />
+              </div>
+              <h3 class="font-semibold text-charcoal">Hannah Berke</h3>
+              <p class="text-caption text-stone">Chief of Staff</p>
+            </article>
+
+            <article class="team-member text-center group" data-role="operator">
+              <div class="w-32 h-32 mx-auto mb-4 rounded-2xl overflow-hidden photo-hover">
+                <img src="img/team/tom-glaser.png" alt="Tom Glaser" class="w-full h-full object-cover" loading="lazy" />
+              </div>
+              <h3 class="font-semibold text-charcoal">Tom Glaser</h3>
+              <p class="text-caption text-stone">CFO</p>
+            </article>
+
+            <article class="team-member text-center group" data-role="operator">
+              <div class="w-32 h-32 mx-auto mb-4 rounded-2xl overflow-hidden photo-hover">
+                <img src="img/team/matt-birnbaum.jpg" alt="Matt Birnbaum" class="w-full h-full object-cover" loading="lazy" />
+              </div>
+              <h3 class="font-semibold text-charcoal">Matt Birnbaum</h3>
+              <p class="text-caption text-stone">Talent Partner</p>
+            </article>
+
+            <article class="team-member text-center group" data-role="operator">
+              <div class="w-32 h-32 mx-auto mb-4 rounded-2xl overflow-hidden photo-hover">
+                <img src="img/team/jenny-thai.png" alt="Jenny Thai" class="w-full h-full object-cover" loading="lazy" />
+              </div>
+              <h3 class="font-semibold text-charcoal">Jenny Thai</h3>
+              <p class="text-caption text-stone">Head of Marketing</p>
+            </article>
+
+            <article class="team-member text-center group" data-role="operator">
+              <div class="w-32 h-32 mx-auto mb-4 rounded-2xl overflow-hidden photo-hover">
+                <img src="img/team/emma-krivoshein.png" alt="Emma Krivoshein" class="w-full h-full object-cover" loading="lazy" />
+              </div>
+              <h3 class="font-semibold text-charcoal">Emma Krivoshein</h3>
+              <p class="text-caption text-stone">Senior Operations Associate</p>
+            </article>
+
+            <article class="team-member text-center group" data-role="operator">
+              <div class="w-32 h-32 mx-auto mb-4 rounded-2xl overflow-hidden photo-hover">
+                <img src="img/team/alex-gao.png" alt="Alex Gao" class="w-full h-full object-cover" loading="lazy" />
+              </div>
+              <h3 class="font-semibold text-charcoal">Alex Gao</h3>
+              <p class="text-caption text-stone">Engineer</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══ Apply CTA ═══ -->
+      <section class="bg-forest text-cream py-24 md:py-32 relative overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-br from-forest via-forest to-pine opacity-80"></div>
+        <div class="max-w-7xl mx-auto px-6 text-center relative z-10">
+          <h2 class="text-display text-cream mb-6" data-animate="fade-up">
+            Work with a team that's been<br />where you are.
+          </h2>
+          <p class="text-body-lg text-sage max-w-xl mx-auto mb-10 leading-relaxed" data-animate="fade-up" data-delay="100">
+            Every partner was a founder first. We know the chaos, the uncertainty, and the breakthroughs.
+          </p>
+          <div class="flex flex-wrap justify-center gap-4" data-animate="fade-up" data-delay="200">
+            <a href="index.html#apply" class="btn-primary">Apply to PearX</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ═══ Footer ═══ -->
+    <footer class="bg-forest text-sage border-t border-pine">
+      <div class="max-w-7xl mx-auto px-6 py-12">
+        <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-8">
+          <div>
+            <img src="img/pear-logo-footer.svg" alt="Pear VC" class="h-6 mb-2" />
+            <p class="text-caption text-sage">San Francisco & Menlo Park</p>
+          </div>
+          <nav class="flex flex-wrap gap-6" aria-label="Footer">
+            <a href="pearx.html" class="text-caption text-sage no-underline hover:text-cream transition-colors">PearX</a>
+            <a href="companies.html" class="text-caption text-sage no-underline hover:text-cream transition-colors">Companies</a>
+            <a href="team.html" class="text-caption text-sage no-underline hover:text-cream transition-colors">Team</a>
+            <a href="index.html#apply" class="text-caption text-sage no-underline hover:text-cream transition-colors">Apply</a>
+          </nav>
+          <p class="text-caption text-sage/60">&copy; 2026 Pear VC. From zero to one, and beyond.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/animations.js"></script>
+    <script>
+      // ─── Team Filter ───
+      const tabs = document.querySelectorAll(".team-filter-tab");
+      const members = document.querySelectorAll(".team-member");
+
+      tabs.forEach((tab) => {
+        tab.addEventListener("click", () => {
+          const filter = tab.dataset.filter;
+
+          tabs.forEach((t) => {
+            t.classList.remove("bg-charcoal", "text-cream", "active");
+            t.classList.add("bg-sand", "text-stone");
+            t.setAttribute("aria-selected", "false");
+          });
+          tab.classList.remove("bg-sand", "text-stone");
+          tab.classList.add("bg-charcoal", "text-cream", "active");
+          tab.setAttribute("aria-selected", "true");
+
+          members.forEach((member) => {
+            const role = member.dataset.role;
+            if (filter === "all" || role === filter) {
+              member.style.display = "";
+            } else {
+              member.style.display = "none";
+            }
+          });
+        });
+      });
+    </script>
+  </body>
+</html>

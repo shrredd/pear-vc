@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio Companies | Pear VC</title>
+    <meta
+      name="description"
+      content="Pear has seeded 200+ companies worth over $300 billion, including DoorDash, Gusto, Vanta, AppLovin, Dropbox, and more."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="dist/output.css" />
+  </head>
+
+  <body>
+    <!-- ═══ Navigation ═══ -->
+    <header class="site-header fixed top-0 left-0 right-0 z-50">
+      <div class="max-w-7xl mx-auto px-6 flex items-center justify-between h-18">
+        <a href="/" class="flex items-center gap-2 no-underline">
+          <img src="img/pear-logo.png" alt="Pear VC" class="h-8" />
+        </a>
+        <nav class="hidden md:flex items-center gap-8" aria-label="Primary">
+          <a href="pearx.html" class="overline no-underline hover:text-charcoal transition-colors">PearX</a>
+          <a href="companies.html" class="overline no-underline text-charcoal">Companies</a>
+          <a href="team.html" class="overline no-underline hover:text-charcoal transition-colors">Team</a>
+          <a href="index.html#apply" class="btn-primary">Apply to PearX</a>
+        </nav>
+        <button
+          class="md:hidden flex flex-col gap-1.5 p-2 -mr-2"
+          id="menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+          aria-label="Toggle navigation menu"
+        >
+          <span class="block w-6 h-0.5 bg-charcoal transition-transform origin-center" id="bar1"></span>
+          <span class="block w-6 h-0.5 bg-charcoal transition-opacity" id="bar2"></span>
+          <span class="block w-6 h-0.5 bg-charcoal transition-transform origin-center" id="bar3"></span>
+        </button>
+      </div>
+      <div
+        id="mobile-menu"
+        class="fixed inset-0 top-18 bg-cream z-40 flex-col items-center justify-center gap-10 hidden"
+      >
+        <nav class="flex flex-col items-center gap-8 text-center">
+          <a href="pearx.html" class="font-display text-4xl text-charcoal no-underline">PearX</a>
+          <a href="companies.html" class="font-display text-4xl text-charcoal no-underline">Companies</a>
+          <a href="team.html" class="font-display text-4xl text-charcoal no-underline">Team</a>
+          <a href="index.html#apply" class="btn-primary text-lg mt-4">Apply to PearX</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- ═══ Hero ═══ -->
+      <section class="pt-32 pb-16 md:pt-40 md:pb-20">
+        <div class="max-w-7xl mx-auto px-6">
+          <p class="overline mb-6" data-animate="fade-up">Portfolio</p>
+          <h1 class="text-display-hero max-w-4xl mb-8" data-animate="fade-up" data-delay="100">
+            200+ companies.<br />
+            <span class="italic">Over $300 billion in value.</span>
+          </h1>
+          <p class="text-body-lg text-stone max-w-2xl leading-relaxed" data-animate="fade-up" data-delay="200">
+            From pre-seed to IPO, Pear has backed founders building category-defining companies
+            across AI, SaaS, Healthcare, FinTech, Climate, Biotech, and more.
+          </p>
+        </div>
+      </section>
+
+      <!-- ═══ Filter Tabs ═══ -->
+      <section class="border-b border-warm-gray">
+        <div class="max-w-7xl mx-auto px-6">
+          <div class="flex flex-wrap gap-2 py-4" role="tablist" aria-label="Filter companies by category" id="filter-tabs">
+            <button role="tab" aria-selected="true" class="filter-tab active overline px-4 py-2 rounded-full bg-charcoal text-cream transition-colors" data-filter="all">All</button>
+            <button role="tab" aria-selected="false" class="filter-tab overline px-4 py-2 rounded-full bg-sand text-stone hover:bg-charcoal hover:text-cream transition-colors" data-filter="featured">Featured</button>
+            <button role="tab" aria-selected="false" class="filter-tab overline px-4 py-2 rounded-full bg-sand text-stone hover:bg-charcoal hover:text-cream transition-colors" data-filter="ai">AI</button>
+            <button role="tab" aria-selected="false" class="filter-tab overline px-4 py-2 rounded-full bg-sand text-stone hover:bg-charcoal hover:text-cream transition-colors" data-filter="saas">SaaS</button>
+            <button role="tab" aria-selected="false" class="filter-tab overline px-4 py-2 rounded-full bg-sand text-stone hover:bg-charcoal hover:text-cream transition-colors" data-filter="fintech">FinTech</button>
+            <button role="tab" aria-selected="false" class="filter-tab overline px-4 py-2 rounded-full bg-sand text-stone hover:bg-charcoal hover:text-cream transition-colors" data-filter="healthcare">Healthcare</button>
+            <button role="tab" aria-selected="false" class="filter-tab overline px-4 py-2 rounded-full bg-sand text-stone hover:bg-charcoal hover:text-cream transition-colors" data-filter="consumer">Consumer</button>
+            <button role="tab" aria-selected="false" class="filter-tab overline px-4 py-2 rounded-full bg-sand text-stone hover:bg-charcoal hover:text-cream transition-colors" data-filter="climate">Climate</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══ Company Grid ═══ -->
+      <section class="py-16 md:py-24">
+        <div class="max-w-7xl mx-auto px-6">
+          <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4" id="company-grid" data-animate="fade-up">
+            <!-- DoorDash -->
+            <article class="company-card bg-sand rounded-2xl p-6 flex flex-col items-center text-center transition-all hover:shadow-lg hover:-translate-y-1" data-category="featured consumer">
+              <div class="w-16 h-16 mb-4 flex items-center justify-center">
+                <img src="img/companies/doordash.svg" alt="DoorDash logo" class="max-w-full max-h-full object-contain" loading="lazy" />
+              </div>
+              <h3 class="font-semibold text-charcoal mb-1">DoorDash</h3>
+              <p class="text-caption text-stone">IPO: DASH</p>
+            </article>
+
+            <!-- Gusto -->
+            <article class="company-card bg-sand rounded-2xl p-6 flex flex-col items-center text-center transition-all hover:shadow-lg hover:-translate-y-1" data-category="featured saas">
+              <div class="w-16 h-16 mb-4 flex items-center justify-center">
+                <img src="img/companies/gusto.png" alt="Gusto logo" class="max-w-full max-h-full object-contain" loading="lazy" />
+              </div>
+              <h3 class="font-semibold text-charcoal mb-1">Gusto</h3>
+              <p class="text-caption text-stone">HR & Payroll</p>
+            </article>
+
+            <!-- Vanta -->
+            <article class="company-card bg-sand rounded-2xl p-6 flex flex-col items-center text-center transition-all hover:shadow-lg hover:-translate-y-1" data-category="featured saas">
+              <div class="w-16 h-16 mb-4 flex items-center justify-center">
+                <img src="img/companies/vanta.svg" alt="Vanta logo" class="max-w-full max-h-full object-contain" loading="lazy" />
+              </div>
+              <h3 class="font-semibold text-charcoal mb-1">Vanta</h3>
+              <p class="text-caption text-stone">Security & Compliance</p>
+            </article>
+
+            <!-- AppLovin -->
+            <article class="company-card bg-sand rounded-2xl p-6 flex flex-col items-center text-center transition-all hover:shadow-lg hover:-translate-y-1" data-category="featured ai">
+              <div class="w-16 h-16 mb-4 flex items-center justify-center">
+                <img src="img/companies/applovin.svg" alt="AppLovin logo" class="max-w-full max-h-full object-contain" loading="lazy" />
+              </div>
+              <h3 class="font-semibold text-charcoal mb-1">AppLovin</h3>
+              <p class="text-caption text-stone">IPO: APP</p>
+            </article>
+
+            <!-- Guardant Health -->
+            <article class="company-card bg-sand rounded-2xl p-6 flex flex-col items-center text-center transition-all hover:shadow-lg hover:-translate-y-1" data-category="featured healthcare">
+              <div class="w-16 h-16 mb-4 flex items-center justify-center">
+                <img src="img/companies/guardant.png" alt="Guardant Health logo" class="max-w-full max-h-full object-contain" loading="lazy" />
+              </div>
+              <h3 class="font-semibold text-charcoal mb-1">Guardant Health</h3>
+              <p class="text-caption text-stone">IPO: GH</p>
+            </article>
+
+            <!-- Aurora Solar -->
+            <article class="company-card bg-sand rounded-2xl p-6 flex flex-col items-center text-center transition-all hover:shadow-lg hover:-translate-y-1" data-category="featured climate">
+              <div class="w-16 h-16 mb-4 flex items-center justify-center">
+                <img src="img/companies/aurora-solar.png" alt="Aurora Solar logo" class="max-w-full max-h-full object-contain" loading="lazy" />
+              </div>
+              <h3 class="font-semibold text-charcoal mb-1">Aurora Solar</h3>
+              <p class="text-caption text-stone">Clean Energy</p>
+            </article>
+
+            <!-- Branch -->
+            <article class="company-card bg-sand rounded-2xl p-6 flex flex-col items-center text-center transition-all hover:shadow-lg hover:-translate-y-1" data-category="featured fintech">
+              <div class="w-16 h-16 mb-4 flex items-center justify-center">
+                <img src="img/companies/branch.png" alt="Branch logo" class="max-w-full max-h-full object-contain" loading="lazy" />
+              </div>
+              <h3 class="font-semibold text-charcoal mb-1">Branch</h3>
+              <p class="text-caption text-stone">Insurance</p>
+            </article>
+
+            <!-- SoundHound -->
+            <article class="company-card bg-sand rounded-2xl p-6 flex flex-col items-center text-center transition-all hover:shadow-lg hover:-translate-y-1" data-category="featured ai">
+              <div class="w-16 h-16 mb-4 flex items-center justify-center">
+                <img src="img/companies/soundhound.svg" alt="SoundHound logo" class="max-w-full max-h-full object-contain" loading="lazy" />
+              </div>
+              <h3 class="font-semibold text-charcoal mb-1">SoundHound</h3>
+              <p class="text-caption text-stone">Voice AI</p>
+            </article>
+
+            <!-- WindBorne -->
+            <article class="company-card bg-sand rounded-2xl p-6 flex flex-col items-center text-center transition-all hover:shadow-lg hover:-translate-y-1" data-category="climate ai">
+              <div class="w-16 h-16 mb-4 flex items-center justify-center">
+                <img src="img/companies/windborne.svg" alt="WindBorne logo" class="max-w-full max-h-full object-contain" loading="lazy" />
+              </div>
+              <h3 class="font-semibold text-charcoal mb-1">WindBorne Systems</h3>
+              <p class="text-caption text-stone">Weather Intelligence</p>
+            </article>
+
+            <!-- Affinity -->
+            <article class="company-card bg-sand rounded-2xl p-6 flex flex-col items-center text-center transition-all hover:shadow-lg hover:-translate-y-1" data-category="saas">
+              <div class="w-16 h-16 mb-4 flex items-center justify-center">
+                <img src="img/companies/affinity.png" alt="Affinity logo" class="max-w-full max-h-full object-contain" loading="lazy" />
+              </div>
+              <h3 class="font-semibold text-charcoal mb-1">Affinity</h3>
+              <p class="text-caption text-stone">Relationship Intelligence</p>
+            </article>
+
+            <!-- Federato -->
+            <article class="company-card bg-sand rounded-2xl p-6 flex flex-col items-center text-center transition-all hover:shadow-lg hover:-translate-y-1" data-category="ai fintech">
+              <div class="w-16 h-16 mb-4 flex items-center justify-center">
+                <img src="img/companies/federato.png" alt="Federato logo" class="max-w-full max-h-full object-contain" loading="lazy" />
+              </div>
+              <h3 class="font-semibold text-charcoal mb-1">Federato</h3>
+              <p class="text-caption text-stone">AI Underwriting</p>
+            </article>
+
+            <!-- BioAge -->
+            <article class="company-card bg-sand rounded-2xl p-6 flex flex-col items-center text-center transition-all hover:shadow-lg hover:-translate-y-1" data-category="healthcare">
+              <div class="w-16 h-16 mb-4 flex items-center justify-center">
+                <img src="img/companies/bioage.png" alt="BioAge Labs logo" class="max-w-full max-h-full object-contain" loading="lazy" />
+              </div>
+              <h3 class="font-semibold text-charcoal mb-1">BioAge Labs</h3>
+              <p class="text-caption text-stone">IPO: BIOA</p>
+            </article>
+
+            <!-- Viz.ai -->
+            <article class="company-card bg-sand rounded-2xl p-6 flex flex-col items-center text-center transition-all hover:shadow-lg hover:-translate-y-1" data-category="ai healthcare">
+              <div class="w-16 h-16 mb-4 flex items-center justify-center">
+                <img src="img/companies/vizai.svg" alt="Viz.ai logo" class="max-w-full max-h-full object-contain" loading="lazy" />
+              </div>
+              <h3 class="font-semibold text-charcoal mb-1">Viz.ai</h3>
+              <p class="text-caption text-stone">Medical AI</p>
+            </article>
+
+            <!-- Cardless -->
+            <article class="company-card bg-sand rounded-2xl p-6 flex flex-col items-center text-center transition-all hover:shadow-lg hover:-translate-y-1" data-category="fintech">
+              <div class="w-16 h-16 mb-4 flex items-center justify-center">
+                <img src="img/companies/cardless.png" alt="Cardless logo" class="max-w-full max-h-full object-contain" loading="lazy" />
+              </div>
+              <h3 class="font-semibold text-charcoal mb-1">Cardless</h3>
+              <p class="text-caption text-stone">Credit Cards</p>
+            </article>
+
+            <!-- Piston -->
+            <article class="company-card bg-sand rounded-2xl p-6 flex flex-col items-center text-center transition-all hover:shadow-lg hover:-translate-y-1" data-category="ai saas">
+              <div class="w-16 h-16 mb-4 flex items-center justify-center">
+                <img src="img/companies/piston.svg" alt="Piston logo" class="max-w-full max-h-full object-contain" loading="lazy" />
+              </div>
+              <h3 class="font-semibold text-charcoal mb-1">Piston</h3>
+              <p class="text-caption text-stone">Developer Tools</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══ Apply CTA ═══ -->
+      <section class="bg-forest text-cream py-24 md:py-32 relative overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-br from-forest via-forest to-pine opacity-80"></div>
+        <div class="max-w-7xl mx-auto px-6 text-center relative z-10">
+          <h2 class="text-display text-cream mb-6" data-animate="fade-up">
+            Join the next generation of<br />
+            <span class="italic">defining companies.</span>
+          </h2>
+          <p class="text-body-lg text-sage max-w-xl mx-auto mb-10 leading-relaxed" data-animate="fade-up" data-delay="100">
+            We back founders at the earliest stage with hands-on support from operators who've built and scaled companies.
+          </p>
+          <div class="flex flex-wrap justify-center gap-4" data-animate="fade-up" data-delay="200">
+            <a href="index.html#apply" class="btn-primary">Apply to PearX</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ═══ Footer ═══ -->
+    <footer class="bg-forest text-sage border-t border-pine">
+      <div class="max-w-7xl mx-auto px-6 py-12">
+        <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-8">
+          <div>
+            <img src="img/pear-logo-footer.svg" alt="Pear VC" class="h-6 mb-2" />
+            <p class="text-caption text-sage">San Francisco & Menlo Park</p>
+          </div>
+          <nav class="flex flex-wrap gap-6" aria-label="Footer">
+            <a href="pearx.html" class="text-caption text-sage no-underline hover:text-cream transition-colors">PearX</a>
+            <a href="companies.html" class="text-caption text-sage no-underline hover:text-cream transition-colors">Companies</a>
+            <a href="team.html" class="text-caption text-sage no-underline hover:text-cream transition-colors">Team</a>
+            <a href="index.html#apply" class="text-caption text-sage no-underline hover:text-cream transition-colors">Apply</a>
+          </nav>
+          <p class="text-caption text-sage/60">&copy; 2026 Pear VC. From zero to one, and beyond.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/animations.js"></script>
+    <script>
+      // ─── Company Filter ───
+      const tabs = document.querySelectorAll(".filter-tab");
+      const cards = document.querySelectorAll(".company-card");
+
+      tabs.forEach((tab) => {
+        tab.addEventListener("click", () => {
+          const filter = tab.dataset.filter;
+
+          // Update tab states
+          tabs.forEach((t) => {
+            t.classList.remove("bg-charcoal", "text-cream", "active");
+            t.classList.add("bg-sand", "text-stone");
+            t.setAttribute("aria-selected", "false");
+          });
+          tab.classList.remove("bg-sand", "text-stone");
+          tab.classList.add("bg-charcoal", "text-cream", "active");
+          tab.setAttribute("aria-selected", "true");
+
+          // Filter cards
+          cards.forEach((card) => {
+            const categories = card.dataset.category.split(" ");
+            if (filter === "all" || categories.includes(filter)) {
+              card.style.display = "";
+            } else {
+              card.style.display = "none";
+            }
+          });
+        });
+      });
+    </script>
+  </body>
+</html>

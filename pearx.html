@@ -1,0 +1,744 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PearX Accelerator | Pear VC</title>
+    <meta
+      name="description"
+      content="PearX is an exclusive, small-batch accelerator for pre-seed companies. 12 weeks, $250K-$2M investment, in-person in the SF Bay Area. Less than 1% acceptance rate."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="dist/output.css" />
+  </head>
+
+  <body>
+    <!-- ═══ Navigation ═══ -->
+    <header class="site-header fixed top-0 left-0 right-0 z-50">
+      <div class="max-w-7xl mx-auto px-6 flex items-center justify-between h-18">
+        <a href="/" class="flex items-center gap-2 no-underline">
+          <img src="img/pear-logo.png" alt="Pear VC" class="h-8" />
+        </a>
+        <nav class="hidden md:flex items-center gap-8" aria-label="Primary">
+          <a href="pearx.html" class="overline no-underline text-charcoal">PearX</a>
+          <a href="companies.html" class="overline no-underline hover:text-charcoal transition-colors">Companies</a>
+          <a href="team.html" class="overline no-underline hover:text-charcoal transition-colors">Team</a>
+          <a href="index.html#apply" class="btn-primary">Apply to PearX</a>
+        </nav>
+        <button
+          class="md:hidden flex flex-col gap-1.5 p-2 -mr-2"
+          id="menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+          aria-label="Toggle navigation menu"
+        >
+          <span class="block w-6 h-0.5 bg-charcoal transition-transform origin-center" id="bar1"></span>
+          <span class="block w-6 h-0.5 bg-charcoal transition-opacity" id="bar2"></span>
+          <span class="block w-6 h-0.5 bg-charcoal transition-transform origin-center" id="bar3"></span>
+        </button>
+      </div>
+      <div
+        id="mobile-menu"
+        class="fixed inset-0 top-18 bg-cream z-40 flex-col items-center justify-center gap-10 hidden"
+      >
+        <nav class="flex flex-col items-center gap-8 text-center">
+          <a href="pearx.html" class="font-display text-4xl text-charcoal no-underline">PearX</a>
+          <a href="companies.html" class="font-display text-4xl text-charcoal no-underline">Companies</a>
+          <a href="team.html" class="font-display text-4xl text-charcoal no-underline">Team</a>
+          <a href="index.html#apply" class="btn-primary text-lg mt-4">Apply to PearX</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- ═══ HERO ═══ -->
+      <section class="pt-32 pb-20 md:pt-40 md:pb-28">
+        <div class="max-w-7xl mx-auto px-6">
+          <div class="grid lg:grid-cols-12 gap-12 items-center">
+            <div class="lg:col-span-7">
+              <p class="overline mb-6" data-animate="fade-up">PearX Accelerator &middot; S26 Applications Open</p>
+              <h1 class="text-display-hero max-w-4xl mb-8" data-animate="fade-up" data-delay="100">
+                The only accelerator where<br />
+                <span class="italic text-pine">your partner was a founder too.</span>
+              </h1>
+              <p
+                class="text-body-lg text-stone max-w-xl mb-10 leading-relaxed"
+                data-animate="fade-up"
+                data-delay="200"
+              >
+                PearX isn't a lecture series with office hours bolted on. Every team gets a dedicated
+                Pear partner &mdash; someone who's built, sold, or scaled a company &mdash; working
+                alongside them for 12 weeks and beyond. ~20 companies per cohort. In-person in the Bay Area.
+              </p>
+              <div class="flex flex-wrap items-center gap-4 mb-6" data-animate="fade-up" data-delay="300">
+                <a href="index.html#apply" class="btn-primary">
+                  Apply to PearX S26
+                  <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                  </svg>
+                </a>
+                <a href="#how-it-works" class="btn-secondary">How it works</a>
+              </div>
+              <div class="flex items-center gap-6 text-caption text-stone" data-animate="fade-in" data-delay="400">
+                <span class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-sand border border-warm-gray">
+                  <span class="w-1.5 h-1.5 rounded-full bg-pear-dark animate-pulse"></span>
+                  Early deadline: February 22, 2026
+                </span>
+              </div>
+            </div>
+            <div class="lg:col-span-5 hidden lg:block" data-animate="fade-up" data-delay="200">
+              <div class="relative">
+                <div class="rounded-3xl overflow-hidden shadow-2xl photo-hover">
+                  <img
+                    src="img/pearx/demo-day.jpg"
+                    alt="PearX Demo Day presentation"
+                    class="w-full aspect-[4/5] object-cover"
+                  />
+                </div>
+                <div class="absolute -bottom-5 -left-6 bg-forest text-cream rounded-2xl p-4 shadow-xl">
+                  <p class="font-display text-2xl">&lt;1%</p>
+                  <p class="text-caption text-sage mt-0.5">Acceptance rate</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══ KEY STATS ═══ -->
+      <section class="py-16 bg-sand">
+        <div class="max-w-7xl mx-auto px-6">
+          <div class="grid grid-cols-2 lg:grid-cols-4 gap-4" data-animate="fade-up">
+            <div class="bg-cream rounded-2xl p-6 lg:p-8 text-center">
+              <p class="stat-number text-pear-dark">$250K&ndash;$2M</p>
+              <p class="text-caption text-stone mt-2">Investment per company</p>
+            </div>
+            <div class="bg-cream rounded-2xl p-6 lg:p-8 text-center">
+              <p class="stat-number">90%</p>
+              <p class="text-caption text-stone mt-2">Go on to raise from top-tier VCs</p>
+            </div>
+            <div class="bg-cream rounded-2xl p-6 lg:p-8 text-center">
+              <p class="stat-number">15+</p>
+              <p class="text-caption text-stone mt-2">Companies valued at $100M+</p>
+            </div>
+            <div class="bg-cream rounded-2xl p-6 lg:p-8 text-center">
+              <p class="stat-number">$1M+</p>
+              <p class="text-caption text-stone mt-2">In cloud credits included</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══ WHY PEARX IS DIFFERENT ═══ -->
+      <section class="py-24 md:py-32 lg:py-40">
+        <div class="max-w-7xl mx-auto px-6">
+          <div class="max-w-3xl mb-16" data-animate="fade-up">
+            <p class="overline mb-4">Why PearX</p>
+            <h2 class="text-display mb-6">
+              Most accelerators give you a stage.<br />
+              <span class="italic">We give you a co-pilot.</span>
+            </h2>
+            <p class="text-body-lg text-stone leading-relaxed">
+              The difference between PearX and every other accelerator is what happens in the room.
+              No generic curriculum. No rotating speakers who don't know your company. Each PearX team
+              gets a dedicated partner who's matched to their vertical &mdash; and who works with them
+              weekly for the entire program and beyond.
+            </p>
+          </div>
+
+          <div class="grid md:grid-cols-3 gap-8" data-animate="fade-up" data-delay="100">
+            <!-- Differentiator 1 -->
+            <article class="bg-sand rounded-2xl p-8 lg:p-10 relative overflow-hidden group">
+              <div class="w-12 h-12 rounded-xl bg-pear/20 flex items-center justify-center mb-6">
+                <svg class="w-6 h-6 text-pear-dark" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M15 19.128a9.38 9.38 0 002.625.372 9.337 9.337 0 004.121-.952 4.125 4.125 0 00-7.533-2.493M15 19.128v-.003c0-1.113-.285-2.16-.786-3.07M15 19.128v.106A12.318 12.318 0 018.624 21c-2.331 0-4.512-.645-6.374-1.766l-.001-.109a6.375 6.375 0 0111.964-3.07M12 6.375a3.375 3.375 0 11-6.75 0 3.375 3.375 0 016.75 0zm8.25 2.25a2.625 2.625 0 11-5.25 0 2.625 2.625 0 015.25 0z" />
+                </svg>
+              </div>
+              <h3 class="text-heading mb-3">Founder-matched partners</h3>
+              <p class="text-body text-stone leading-relaxed">
+                Your Pear partner isn't a career investor giving advice from the sidelines. They've
+                built companies, hired teams, and navigated the same chaos you're in. They're matched
+                to your vertical and work with you one-on-one every week.
+              </p>
+            </article>
+
+            <!-- Differentiator 2 -->
+            <article class="bg-sand rounded-2xl p-8 lg:p-10 relative overflow-hidden group">
+              <div class="w-12 h-12 rounded-xl bg-pear/20 flex items-center justify-center mb-6">
+                <svg class="w-6 h-6 text-pear-dark" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z" />
+                </svg>
+              </div>
+              <h3 class="text-heading mb-3">No competitors in your cohort</h3>
+              <p class="text-body text-stone leading-relaxed">
+                We'll never put two companies competing in the same market into the same class.
+                You can share openly, get honest feedback, and build real relationships without
+                worrying about who's listening.
+              </p>
+            </article>
+
+            <!-- Differentiator 3 -->
+            <article class="bg-sand rounded-2xl p-8 lg:p-10 relative overflow-hidden group">
+              <div class="w-12 h-12 rounded-xl bg-pear/20 flex items-center justify-center mb-6">
+                <svg class="w-6 h-6 text-pear-dark" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+              </div>
+              <h3 class="text-heading mb-3">Support that doesn't expire</h3>
+              <p class="text-body text-stone leading-relaxed">
+                The program is 12 weeks. The relationship is forever. Pear stays involved through
+                every fundraise, every key hire, every board meeting. We were there for DoorDash
+                at $0 and at IPO.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══ WHAT YOU GET (re-structured: 2-col with image) ═══ -->
+      <section class="py-24 md:py-32 lg:py-40 bg-forest text-cream" id="how-it-works">
+        <div class="max-w-7xl mx-auto px-6">
+          <div class="grid lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+            <!-- Left: image + pull quote -->
+            <div class="lg:col-span-5" data-animate="fade-up">
+              <div class="rounded-3xl overflow-hidden photo-hover mb-8">
+                <img
+                  src="img/pearx/capital.jpg"
+                  alt="PearX founders working together"
+                  class="w-full aspect-[4/3] object-cover"
+                  loading="lazy"
+                />
+              </div>
+              <blockquote class="border-l-2 border-pear pl-6">
+                <p class="font-display text-xl italic text-cream/90 leading-snug mb-4">
+                  The Pear team has always been first and foremost to bet on the people.
+                  They were there before we had anything.
+                </p>
+                <footer>
+                  <p class="text-caption font-semibold text-cream">Tony Xu</p>
+                  <p class="text-caption text-sage">Co-Founder & CEO, DoorDash</p>
+                </footer>
+              </blockquote>
+            </div>
+
+            <!-- Right: what you get list -->
+            <div class="lg:col-span-7" data-animate="fade-up" data-delay="100">
+              <p class="overline-light mb-4">What you get</p>
+              <h2 class="text-display text-cream mb-10">
+                Everything you need to go from<br />
+                <span class="italic text-pear">idea to first million.</span>
+              </h2>
+
+              <div class="space-y-6">
+                <div class="flex gap-5 items-start pb-6 border-b border-pine">
+                  <div class="w-10 h-10 rounded-lg bg-pear/15 flex items-center justify-center shrink-0 mt-0.5">
+                    <span class="font-display text-lg text-pear">$</span>
+                  </div>
+                  <div>
+                    <h3 class="font-semibold text-cream mb-1">$250K &ndash; $2M in capital</h3>
+                    <p class="text-body text-sage leading-relaxed">
+                      Flexible investment sized to your stage. Enough runway to focus on building,
+                      not fundraising.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="flex gap-5 items-start pb-6 border-b border-pine">
+                  <div class="w-10 h-10 rounded-lg bg-pear/15 flex items-center justify-center shrink-0 mt-0.5">
+                    <svg class="w-5 h-5 text-pear" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M18 18.72a9.094 9.094 0 003.741-.479 3 3 0 00-4.682-2.72m.94 3.198l.001.031c0 .225-.012.447-.037.666A11.944 11.944 0 0112 21c-2.17 0-4.207-.576-5.963-1.584A6.062 6.062 0 016 18.719m12 0a5.971 5.971 0 00-.941-3.197m0 0A5.995 5.995 0 0012 12.75a5.995 5.995 0 00-5.058 2.772m0 0a3 3 0 00-4.681 2.72 8.986 8.986 0 003.74.477m.94-3.197a5.971 5.971 0 00-.94 3.197M15 6.75a3 3 0 11-6 0 3 3 0 016 0zm6 3a2.25 2.25 0 11-4.5 0 2.25 2.25 0 014.5 0zm-13.5 0a2.25 2.25 0 11-4.5 0 2.25 2.25 0 014.5 0z" />
+                    </svg>
+                  </div>
+                  <div>
+                    <h3 class="font-semibold text-cream mb-1">Dedicated partner mentorship</h3>
+                    <p class="text-body text-sage leading-relaxed">
+                      Weekly one-on-one sessions with a partner matched to your vertical.
+                      Not a rotating cast &mdash; someone who knows your company deeply.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="flex gap-5 items-start pb-6 border-b border-pine">
+                  <div class="w-10 h-10 rounded-lg bg-pear/15 flex items-center justify-center shrink-0 mt-0.5">
+                    <svg class="w-5 h-5 text-pear" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 6a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0zM4.501 20.118a7.5 7.5 0 0114.998 0A17.933 17.933 0 0112 21.75c-2.676 0-5.216-.584-7.499-1.632z" />
+                    </svg>
+                  </div>
+                  <div>
+                    <h3 class="font-semibold text-cream mb-1">Talent recruiting</h3>
+                    <p class="text-body text-sage leading-relaxed">
+                      A dedicated Pear recruiter helps you land your first engineers, designers,
+                      and PMs. Role definition, sourcing, and closing &mdash; on us.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="flex gap-5 items-start pb-6 border-b border-pine">
+                  <div class="w-10 h-10 rounded-lg bg-pear/15 flex items-center justify-center shrink-0 mt-0.5">
+                    <svg class="w-5 h-5 text-pear" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M3 13.125C3 12.504 3.504 12 4.125 12h2.25c.621 0 1.125.504 1.125 1.125v6.75C7.5 20.496 6.996 21 6.375 21h-2.25A1.125 1.125 0 013 19.875v-6.75zM9.75 8.625c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125v11.25c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 01-1.125-1.125V8.625zM16.5 4.125c0-.621.504-1.125 1.125-1.125h2.25C20.496 3 21 3.504 21 4.125v15.75c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 01-1.125-1.125V4.125z" />
+                    </svg>
+                  </div>
+                  <div>
+                    <h3 class="font-semibold text-cream mb-1">GTM & sales coaching</h3>
+                    <p class="text-body text-sage leading-relaxed">
+                      Customer discovery, positioning, pipeline building, and founder-led sales
+                      motion design. We help you find your first 10 customers.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="flex gap-5 items-start pb-6 border-b border-pine">
+                  <div class="w-10 h-10 rounded-lg bg-pear/15 flex items-center justify-center shrink-0 mt-0.5">
+                    <svg class="w-5 h-5 text-pear" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 3v11.25A2.25 2.25 0 006 16.5h2.25M3.75 3h-1.5m1.5 0h16.5m0 0h1.5m-1.5 0v11.25A2.25 2.25 0 0118 16.5h-2.25m-7.5 0h7.5m-7.5 0l-1 3m8.5-3l1 3m0 0l.5 1.5m-.5-1.5h-9.5m0 0l-.5 1.5m.75-9l3-3 2.148 2.148A12.061 12.061 0 0116.5 7.605" />
+                    </svg>
+                  </div>
+                  <div>
+                    <h3 class="font-semibold text-cream mb-1">Fundraising readiness</h3>
+                    <p class="text-body text-sage leading-relaxed">
+                      Deck iteration, mock investor meetings, objection handling, and warm
+                      introductions to top-tier VCs. Culminates in a curated Demo Day.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="flex gap-5 items-start">
+                  <div class="w-10 h-10 rounded-lg bg-pear/15 flex items-center justify-center shrink-0 mt-0.5">
+                    <svg class="w-5 h-5 text-pear" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 15a4.5 4.5 0 004.5 4.5H18a3.75 3.75 0 001.332-7.257 3 3 0 00-3.758-3.848 5.25 5.25 0 00-10.233 2.33A4.502 4.502 0 002.25 15z" />
+                    </svg>
+                  </div>
+                  <div>
+                    <h3 class="font-semibold text-cream mb-1">$1M+ in cloud credits & workspace</h3>
+                    <p class="text-body text-sage leading-relaxed">
+                      Credits from Microsoft Azure, OpenAI, AWS, and more. Plus access to
+                      Pear Studio &mdash; dedicated workspace in SF and Menlo Park.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══ ALUMNI PROOF ═══ -->
+      <section class="py-24 md:py-32 lg:py-40">
+        <div class="max-w-7xl mx-auto px-6">
+          <div class="max-w-3xl mb-16" data-animate="fade-up">
+            <p class="overline mb-4">PearX Alumni</p>
+            <h2 class="text-display mb-6">
+              Companies that started here.
+            </h2>
+            <p class="text-body-lg text-stone leading-relaxed">
+              PearX alumni have gone on to raise hundreds of millions in follow-on funding,
+              launch category-defining products, and build companies valued at over $100M.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-4" data-animate="fade-up" data-delay="100">
+            <div class="bg-sand rounded-2xl p-6 flex flex-col items-center justify-center text-center aspect-square transition-all hover:shadow-lg hover:-translate-y-1">
+              <img src="img/companies/vanta.svg" alt="Vanta" class="h-6 mb-3 object-contain" loading="lazy" />
+              <p class="text-caption font-semibold text-charcoal">Vanta</p>
+              <p class="text-overline text-stone mt-0.5">Security</p>
+            </div>
+            <div class="bg-sand rounded-2xl p-6 flex flex-col items-center justify-center text-center aspect-square transition-all hover:shadow-lg hover:-translate-y-1">
+              <img src="img/companies/affinity.png" alt="Affinity" class="h-6 mb-3 object-contain" loading="lazy" />
+              <p class="text-caption font-semibold text-charcoal">Affinity</p>
+              <p class="text-overline text-stone mt-0.5">CRM</p>
+            </div>
+            <div class="bg-sand rounded-2xl p-6 flex flex-col items-center justify-center text-center aspect-square transition-all hover:shadow-lg hover:-translate-y-1">
+              <img src="img/companies/vizai.svg" alt="Viz.ai" class="h-6 mb-3 object-contain" loading="lazy" />
+              <p class="text-caption font-semibold text-charcoal">Viz.ai</p>
+              <p class="text-overline text-stone mt-0.5">Medical AI</p>
+            </div>
+            <div class="bg-sand rounded-2xl p-6 flex flex-col items-center justify-center text-center aspect-square transition-all hover:shadow-lg hover:-translate-y-1">
+              <img src="img/companies/federato.png" alt="Federato" class="h-6 mb-3 object-contain" loading="lazy" />
+              <p class="text-caption font-semibold text-charcoal">Federato</p>
+              <p class="text-overline text-stone mt-0.5">InsurTech</p>
+            </div>
+            <div class="bg-sand rounded-2xl p-6 flex flex-col items-center justify-center text-center aspect-square transition-all hover:shadow-lg hover:-translate-y-1">
+              <img src="img/companies/cardless.png" alt="Cardless" class="h-6 mb-3 object-contain" loading="lazy" />
+              <p class="text-caption font-semibold text-charcoal">Cardless</p>
+              <p class="text-overline text-stone mt-0.5">FinTech</p>
+            </div>
+          </div>
+
+          <!-- Alumni outcomes -->
+          <div class="grid md:grid-cols-3 gap-6 mt-10" data-animate="fade-up" data-delay="200">
+            <div class="bg-sand rounded-2xl p-6 text-center">
+              <p class="font-display text-2xl text-charcoal">Valar Labs</p>
+              <p class="text-caption text-stone mt-1">Raised $22M Series A</p>
+            </div>
+            <div class="bg-sand rounded-2xl p-6 text-center">
+              <p class="font-display text-2xl text-charcoal">Learn to Win</p>
+              <p class="text-caption text-stone mt-1">Raised $30M Series A</p>
+            </div>
+            <div class="bg-sand rounded-2xl p-6 text-center">
+              <p class="font-display text-2xl text-charcoal">Seven Starling</p>
+              <p class="text-caption text-stone mt-1">Raised $10.9M Series A</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══ PROGRAM EXPERIENCE (Camp Pear + Demo Day) ═══ -->
+      <section class="py-24 md:py-32 lg:py-40 bg-sand">
+        <div class="max-w-7xl mx-auto px-6">
+          <div class="max-w-3xl mb-16" data-animate="fade-up">
+            <p class="overline mb-4">The experience</p>
+            <h2 class="text-display">Two cohorts a year. Two defining moments in each.</h2>
+          </div>
+
+          <div class="grid md:grid-cols-2 gap-8" data-animate="fade-up" data-delay="100">
+            <article class="rounded-2xl overflow-hidden bg-cream">
+              <div class="aspect-[16/9] photo-hover">
+                <img
+                  src="img/pearx/camp-pear.jpg"
+                  alt="Camp Pear retreat with founders"
+                  class="w-full h-full object-cover"
+                  loading="lazy"
+                />
+              </div>
+              <div class="p-8 lg:p-10">
+                <p class="overline mb-3">Week 1</p>
+                <h3 class="text-heading mb-4">Camp Pear</h3>
+                <p class="text-body text-stone leading-relaxed">
+                  A 3-day immersive retreat to kick off the cohort. Founders bond with their peers,
+                  pressure-test ideas with Pear partners, and hear war stories from operators who've
+                  scaled companies like DoorDash, Gusto, and Freshworks. This is where
+                  lifelong founder friendships begin.
+                </p>
+              </div>
+            </article>
+            <article class="rounded-2xl overflow-hidden bg-cream">
+              <div class="aspect-[16/9] photo-hover">
+                <img
+                  src="img/pearx/demo-day-2.jpg"
+                  alt="PearX Demo Day stage"
+                  class="w-full h-full object-cover"
+                  loading="lazy"
+                />
+              </div>
+              <div class="p-8 lg:p-10">
+                <p class="overline mb-3">Week 12</p>
+                <h3 class="text-heading mb-4">Demo Day</h3>
+                <p class="text-body text-stone leading-relaxed">
+                  Present your company to a curated room of top-tier investors, followed by a
+                  virtual showcase reaching thousands more. But Demo Day is a milestone, not the
+                  finish line &mdash; Pear continues supporting founders through fundraising and far beyond.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══ FEMALE FOUNDERS CIRCLE ═══ -->
+      <section class="py-24 md:py-32 lg:py-40">
+        <div class="max-w-7xl mx-auto px-6">
+          <div class="grid lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+            <!-- Left: Content -->
+            <div class="lg:col-span-7" data-animate="fade-up">
+              <p class="overline mb-4">Female Founders Circle</p>
+              <h2 class="text-display mb-6">
+                Built for women building<br />
+                <span class="italic">the next wave of AI.</span>
+              </h2>
+              <p class="text-body-lg text-stone leading-relaxed mb-6">
+                The Female Founders Circle is a free, 8-week program for technical female and
+                nonbinary entrepreneurs working in AI. Intimate cohorts of ~30 founders meet
+                in-person in San Francisco for workshops, fireside chats, and community &mdash;
+                guided by some of the most accomplished women in tech.
+              </p>
+
+              <!-- FFC Stats -->
+              <div class="grid grid-cols-3 gap-4 mb-8">
+                <div>
+                  <p class="font-display text-2xl lg:text-3xl text-charcoal">350+</p>
+                  <p class="text-caption text-stone mt-1">Community members</p>
+                </div>
+                <div>
+                  <p class="font-display text-2xl lg:text-3xl text-charcoal">8 wks</p>
+                  <p class="text-caption text-stone mt-1">Program duration</p>
+                </div>
+                <div>
+                  <p class="font-display text-2xl lg:text-3xl text-charcoal">Free</p>
+                  <p class="text-caption text-stone mt-1">No cost to founders</p>
+                </div>
+              </div>
+
+              <!-- Notable speakers -->
+              <div class="mb-8">
+                <p class="text-caption font-semibold text-charcoal mb-3">Past speakers & mentors</p>
+                <div class="flex flex-wrap gap-2">
+                  <span class="px-3 py-1.5 rounded-full bg-sand text-caption text-stone">Lisa Su &middot; AMD CEO</span>
+                  <span class="px-3 py-1.5 rounded-full bg-sand text-caption text-stone">Ami Vora &middot; Anthropic</span>
+                  <span class="px-3 py-1.5 rounded-full bg-sand text-caption text-stone">Claire Hughes Johnson &middot; ex-Stripe COO</span>
+                  <span class="px-3 py-1.5 rounded-full bg-sand text-caption text-stone">May Habib &middot; Writer CEO</span>
+                  <span class="px-3 py-1.5 rounded-full bg-sand text-caption text-stone">Kate Ryder &middot; Maven Clinic</span>
+                </div>
+              </div>
+
+              <p class="text-body text-stone leading-relaxed">
+                FFC participants get access to workshops on building 0-to-1 AI products,
+                go-to-market strategy, fundraising, and premier credits from foundational model
+                companies. The only ask: participate actively and consider Pear if you raise.
+              </p>
+            </div>
+
+            <!-- Right: Photo -->
+            <div class="lg:col-span-5" data-animate="fade-up" data-delay="150">
+              <div class="rounded-3xl overflow-hidden shadow-xl photo-hover">
+                <img
+                  src="img/pearx/ffc.jpg"
+                  alt="Female Founders Circle community"
+                  class="w-full aspect-[5/4] object-cover"
+                  loading="lazy"
+                />
+              </div>
+              <p class="text-caption text-stone mt-4 text-center italic">
+                Female Founders Circle, Winter 2025 cohort
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══ 12-WEEK BREAKDOWN (collapsed, detail for those who want it) ═══ -->
+      <section class="py-24 md:py-32 lg:py-40 bg-sand" id="program-structure">
+        <div class="max-w-7xl mx-auto px-6">
+          <div class="grid lg:grid-cols-2 gap-12 lg:gap-20">
+            <!-- Left: Weekly breakdown -->
+            <div data-animate="fade-up">
+              <p class="overline mb-4">12-week sprint</p>
+              <h2 class="text-display mb-4">Week by week.</h2>
+              <p class="text-body-lg text-stone leading-relaxed mb-8">
+                ~3 hours of structured time per week, so you can spend the rest building.
+                Partner check-ins, speaker events, and cohort sessions &mdash; nothing more.
+              </p>
+
+              <div class="space-y-3">
+                <div class="bg-cream rounded-xl p-5 flex gap-4">
+                  <span class="text-caption font-semibold text-pear-dark shrink-0 w-16">Wk 1&ndash;2</span>
+                  <p class="text-body text-stone">Thesis pressure test, risk register, and core hypothesis validation.</p>
+                </div>
+                <div class="bg-cream rounded-xl p-5 flex gap-4">
+                  <span class="text-caption font-semibold text-pear-dark shrink-0 w-16">Wk 3&ndash;4</span>
+                  <p class="text-body text-stone">Customer interviews, ICP refinement, and product roadmap workshop.</p>
+                </div>
+                <div class="bg-cream rounded-xl p-5 flex gap-4">
+                  <span class="text-caption font-semibold text-pear-dark shrink-0 w-16">Wk 5&ndash;6</span>
+                  <p class="text-body text-stone">First hiring plan, recruiting strategy, and comp calibration.</p>
+                </div>
+                <div class="bg-cream rounded-xl p-5 flex gap-4">
+                  <span class="text-caption font-semibold text-pear-dark shrink-0 w-16">Wk 7&ndash;8</span>
+                  <p class="text-body text-stone">GTM experiments, pipeline mapping, and founder-led sales motion.</p>
+                </div>
+                <div class="bg-cream rounded-xl p-5 flex gap-4">
+                  <span class="text-caption font-semibold text-pear-dark shrink-0 w-16">Wk 9&ndash;10</span>
+                  <p class="text-body text-stone">Fundraising prep, deck iteration, mock meetings, objection handling.</p>
+                </div>
+                <div class="bg-cream rounded-xl p-5 flex gap-4">
+                  <span class="text-caption font-semibold text-pear-dark shrink-0 w-16">Wk 11&ndash;12</span>
+                  <p class="text-body text-stone">Demo Day preparation, investor intros, and strategic planning.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right: What you leave with -->
+            <div data-animate="fade-up" data-delay="150">
+              <p class="overline mb-4">Expected outputs</p>
+              <h2 class="text-display mb-4">What you leave with.</h2>
+              <p class="text-body-lg text-stone leading-relaxed mb-8">
+                Concrete, usable deliverables &mdash; not just advice.
+              </p>
+
+              <div class="space-y-6">
+                <article class="border-b border-warm-gray pb-6">
+                  <h3 class="text-heading mb-2">Narrative stack</h3>
+                  <p class="text-body text-stone">Founder story, product story, and market story woven into one compelling arc that resonates with investors and customers.</p>
+                </article>
+                <article class="border-b border-warm-gray pb-6">
+                  <h3 class="text-heading mb-2">Hiring & org blueprint</h3>
+                  <p class="text-body text-stone">Role priorities, scorecards, interview process, and a pipeline of candidates sourced by Pear's talent team.</p>
+                </article>
+                <article class="border-b border-warm-gray pb-6">
+                  <h3 class="text-heading mb-2">Execution dashboard</h3>
+                  <p class="text-body text-stone">Weekly operating metrics tied to your specific bottlenecks. A system you'll use long after the program ends.</p>
+                </article>
+                <article>
+                  <h3 class="text-heading mb-2">Fundraise-ready deck & strategy</h3>
+                  <p class="text-body text-stone">Polished deck, target investor list, process strategy, and the warm introductions to make it happen.</p>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══ FAQ ═══ -->
+      <section class="py-24 md:py-32 lg:py-40">
+        <div class="max-w-7xl mx-auto px-6">
+          <div class="max-w-3xl mb-16" data-animate="fade-up">
+            <p class="overline mb-4">FAQ</p>
+            <h2 class="text-display">Common questions.</h2>
+          </div>
+
+          <div class="max-w-3xl space-y-0" data-animate="fade-up" data-delay="100">
+            <details class="group border-b border-warm-gray" open>
+              <summary class="flex items-center justify-between py-6 cursor-pointer list-none font-display text-heading text-charcoal">
+                What stage should I be at to apply?
+                <svg class="w-5 h-5 text-stone transition-transform group-open:rotate-45 shrink-0 ml-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4" />
+                </svg>
+              </summary>
+              <p class="text-body text-stone pb-6 leading-relaxed">
+                PearX focuses on pre-seed companies. You can apply with just an idea, a prototype,
+                or early traction &mdash; we fund companies with no revenue, no product, or no fully
+                baked idea. If you've raised up to $2M previously, you're still eligible.
+              </p>
+            </details>
+
+            <details class="group border-b border-warm-gray">
+              <summary class="flex items-center justify-between py-6 cursor-pointer list-none font-display text-heading text-charcoal">
+                Do I need a co-founder?
+                <svg class="w-5 h-5 text-stone transition-transform group-open:rotate-45 shrink-0 ml-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4" />
+                </svg>
+              </summary>
+              <p class="text-body text-stone pb-6 leading-relaxed">
+                No. Many PearX founders apply solo or as a pair. We also have a co-founder
+                matching network and can help connect you with potential co-founders.
+              </p>
+            </details>
+
+            <details class="group border-b border-warm-gray">
+              <summary class="flex items-center justify-between py-6 cursor-pointer list-none font-display text-heading text-charcoal">
+                Do I need to relocate to SF?
+                <svg class="w-5 h-5 text-stone transition-transform group-open:rotate-45 shrink-0 ml-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4" />
+                </svg>
+              </summary>
+              <p class="text-body text-stone pb-6 leading-relaxed">
+                Yes. PearX is fully in-person in the San Francisco Bay Area for 12 weeks. We
+                believe in-person collaboration is essential at the earliest stages &mdash; it's
+                where the best work, the deepest relationships, and the fastest iteration happen.
+              </p>
+            </details>
+
+            <details class="group border-b border-warm-gray">
+              <summary class="flex items-center justify-between py-6 cursor-pointer list-none font-display text-heading text-charcoal">
+                How much time does PearX take per week?
+                <svg class="w-5 h-5 text-stone transition-transform group-open:rotate-45 shrink-0 ml-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4" />
+                </svg>
+              </summary>
+              <p class="text-body text-stone pb-6 leading-relaxed">
+                About 3 hours of structured time per week: partner check-ins, speaker events,
+                and one session with your assigned Pear partner. The rest of your time is yours
+                to build. We're intentionally lean &mdash; you should be building, not sitting
+                in lectures.
+              </p>
+            </details>
+
+            <details class="group border-b border-warm-gray">
+              <summary class="flex items-center justify-between py-6 cursor-pointer list-none font-display text-heading text-charcoal">
+                What happens after the 12 weeks?
+                <svg class="w-5 h-5 text-stone transition-transform group-open:rotate-45 shrink-0 ml-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4" />
+                </svg>
+              </summary>
+              <p class="text-body text-stone pb-6 leading-relaxed">
+                The program ends but the partnership doesn't. Pear remains actively involved in
+                recruiting, fundraising, GTM, and strategic decisions as your company scales.
+                We stay with our founders for the entire journey &mdash; through every fundraise,
+                every pivot, every board meeting.
+              </p>
+            </details>
+
+            <details class="group border-b border-warm-gray">
+              <summary class="flex items-center justify-between py-6 cursor-pointer list-none font-display text-heading text-charcoal">
+                What is the Female Founders Circle?
+                <svg class="w-5 h-5 text-stone transition-transform group-open:rotate-45 shrink-0 ml-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4" />
+                </svg>
+              </summary>
+              <p class="text-body text-stone pb-6 leading-relaxed">
+                The FFC is a free, 8-week program for technical female and nonbinary founders
+                working in AI. It's separate from PearX and designed for pre-PMF builders who
+                want community, workshops, and access to world-class mentors like Lisa Su and
+                Claire Hughes Johnson. Applications open periodically.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══ APPLY CTA ═══ -->
+      <section class="bg-forest text-cream py-24 md:py-32 lg:py-40 relative overflow-hidden" id="apply">
+        <div class="absolute inset-0 bg-gradient-to-br from-forest via-forest to-pine opacity-80"></div>
+        <div class="max-w-7xl mx-auto px-6 text-center relative z-10">
+          <p class="overline-light mb-5" data-animate="fade-up">Start building with Pear</p>
+          <h2 class="text-display-hero text-cream mb-6 max-w-3xl mx-auto" data-animate="fade-up" data-delay="100">
+            It's never too early<br />to apply.
+          </h2>
+          <p
+            class="text-body-lg text-sage max-w-xl mx-auto mb-10 leading-relaxed"
+            data-animate="fade-up"
+            data-delay="200"
+          >
+            We fund companies with no revenue, no product, or no fully baked idea. If you're
+            building something ambitious, we want to hear from you.
+          </p>
+          <div class="flex flex-wrap justify-center gap-4 mb-8" data-animate="fade-up" data-delay="300">
+            <a href="#" class="btn-primary">
+              Apply to PearX S26
+              <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+              </svg>
+            </a>
+            <a href="#" class="btn-outline-light">Share your deck</a>
+          </div>
+          <div class="space-y-2" data-animate="fade-in" data-delay="400">
+            <p class="text-caption text-sage">
+              Questions? Reach us at
+              <a href="mailto:founders@pear.vc" class="text-cream underline underline-offset-2 hover:text-pear transition-colors">founders@pear.vc</a>
+            </p>
+            <p class="text-caption text-sage/60">
+              S26 early deadline: February 22, 2026
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ═══ Footer ═══ -->
+    <footer class="bg-forest text-sage border-t border-pine">
+      <div class="max-w-7xl mx-auto px-6 py-12">
+        <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-8">
+          <div>
+            <img src="img/pear-logo-footer.svg" alt="Pear VC" class="h-6 mb-2" />
+            <p class="text-caption text-sage">San Francisco & Menlo Park</p>
+          </div>
+          <nav class="flex flex-wrap gap-6" aria-label="Footer">
+            <a href="pearx.html" class="text-caption text-sage no-underline hover:text-cream transition-colors">PearX</a>
+            <a href="companies.html" class="text-caption text-sage no-underline hover:text-cream transition-colors">Companies</a>
+            <a href="team.html" class="text-caption text-sage no-underline hover:text-cream transition-colors">Team</a>
+            <a href="index.html#apply" class="text-caption text-sage no-underline hover:text-cream transition-colors">Apply</a>
+          </nav>
+          <p class="text-caption text-sage/60">&copy; 2026 Pear VC. From zero to one, and beyond.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/animations.js"></script>
+  </body>
+</html>

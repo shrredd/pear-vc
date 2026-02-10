@@ -1,0 +1,547 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pear VC | From Zero to One, and Beyond</title>
+    <meta
+      name="description"
+      content="Pear is the most founder-embedded VC firm in the world. We help founders go from zero to their first million in revenue — and stay with them for the entire journey."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="dist/output.css" />
+  </head>
+
+  <body>
+    <!-- ═══ Navigation ═══ -->
+    <header class="site-header fixed top-0 left-0 right-0 z-50">
+      <div class="max-w-7xl mx-auto px-6 flex items-center justify-between h-18">
+        <a href="/" class="flex items-center gap-2 no-underline">
+          <img src="img/pear-logo.png" alt="Pear VC" class="h-8" />
+        </a>
+
+        <nav class="hidden md:flex items-center gap-8" aria-label="Primary">
+          <a href="pearx.html" class="overline no-underline hover:text-charcoal transition-colors">PearX</a>
+          <a href="companies.html" class="overline no-underline hover:text-charcoal transition-colors">Companies</a>
+          <a href="team.html" class="overline no-underline hover:text-charcoal transition-colors">Team</a>
+          <a href="#apply" class="btn-primary">Apply to PearX</a>
+        </nav>
+
+        <button
+          class="md:hidden flex flex-col gap-1.5 p-2 -mr-2"
+          id="menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+          aria-label="Toggle navigation menu"
+        >
+          <span class="block w-6 h-0.5 bg-charcoal transition-transform origin-center" id="bar1"></span>
+          <span class="block w-6 h-0.5 bg-charcoal transition-opacity" id="bar2"></span>
+          <span class="block w-6 h-0.5 bg-charcoal transition-transform origin-center" id="bar3"></span>
+        </button>
+      </div>
+
+      <div
+        id="mobile-menu"
+        class="fixed inset-0 top-18 bg-cream z-40 flex-col items-center justify-center gap-10 hidden"
+      >
+        <nav class="flex flex-col items-center gap-8 text-center">
+          <a href="pearx.html" class="font-display text-4xl text-charcoal no-underline">PearX</a>
+          <a href="companies.html" class="font-display text-4xl text-charcoal no-underline">Companies</a>
+          <a href="team.html" class="font-display text-4xl text-charcoal no-underline">Team</a>
+          <a href="#apply" class="btn-primary text-lg mt-4">Apply to PearX</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- ═══ HERO ═══ -->
+      <section class="min-h-[90vh] flex flex-col justify-center pt-28 pb-16 md:pt-36 md:pb-24 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6 relative z-10">
+          <div class="grid lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+            <!-- Left: Copy -->
+            <div class="lg:col-span-7">
+              <p class="overline mb-5" data-animate="fade-up">Pre-seed & seed. Since 2013.</p>
+
+              <h1 class="text-display-hero mb-8 max-w-2xl" data-animate="fade-up" data-delay="100">
+                From zero to one.<br />
+                <span class="italic text-pine">And the ten years after.</span>
+              </h1>
+
+              <p
+                class="text-body-lg text-stone max-w-xl mb-10 leading-relaxed"
+                data-animate="fade-up"
+                data-delay="200"
+              >
+                Most VCs show up for the check and disappear. Pear embeds with founders from
+                first customer to first million in revenue &mdash; and stays for the entire
+                journey. We've done it for DoorDash, Gusto, Vanta, and 200+ companies worth
+                over $300B.
+              </p>
+
+              <div class="flex flex-wrap items-center gap-4 mb-8" data-animate="fade-up" data-delay="300">
+                <a href="#apply" class="btn-primary">
+                  Apply to PearX S26
+                  <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                  </svg>
+                </a>
+                <a href="companies.html" class="btn-secondary">Our Portfolio</a>
+              </div>
+
+              <div class="flex items-center gap-6 text-caption text-stone" data-animate="fade-in" data-delay="400">
+                <span class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-sand border border-warm-gray">
+                  <span class="w-1.5 h-1.5 rounded-full bg-pear-dark animate-pulse"></span>
+                  Applications open &mdash; Early deadline Feb 22
+                </span>
+              </div>
+            </div>
+
+            <!-- Right: Hero image -->
+            <div class="lg:col-span-5 hidden lg:block" data-animate="fade-up" data-delay="200">
+              <div class="relative">
+                <div class="rounded-3xl overflow-hidden shadow-2xl photo-hover">
+                  <img
+                    src="img/hero/team-photo.jpg"
+                    alt="Pear VC team with founders"
+                    class="w-full aspect-[4/5] object-cover"
+                  />
+                </div>
+                <!-- Floating stat card -->
+                <div class="absolute -bottom-6 -left-8 bg-forest text-cream rounded-2xl p-5 shadow-xl">
+                  <p class="font-display text-3xl">$300B+</p>
+                  <p class="text-caption text-sage mt-1">Portfolio value</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══ LOGO MARQUEE ═══ -->
+      <section class="py-10 border-y border-warm-gray overflow-hidden" data-animate="fade-in">
+        <div class="marquee-track flex items-center gap-20 animate-marquee whitespace-nowrap">
+          <img src="img/companies/doordash.svg" alt="DoorDash" class="h-7 opacity-50 hover:opacity-100 transition-opacity" />
+          <img src="img/companies/gusto.png" alt="Gusto" class="h-6 opacity-50 hover:opacity-100 transition-opacity" />
+          <img src="img/companies/vanta.svg" alt="Vanta" class="h-5 opacity-50 hover:opacity-100 transition-opacity" />
+          <img src="img/companies/applovin.svg" alt="AppLovin" class="h-6 opacity-50 hover:opacity-100 transition-opacity" />
+          <img src="img/companies/soundhound.svg" alt="SoundHound" class="h-6 opacity-50 hover:opacity-100 transition-opacity" />
+          <img src="img/companies/guardant.png" alt="Guardant Health" class="h-5 opacity-50 hover:opacity-100 transition-opacity" />
+          <img src="img/companies/aurora-solar.png" alt="Aurora Solar" class="h-6 opacity-50 hover:opacity-100 transition-opacity" />
+          <img src="img/companies/windborne.svg" alt="WindBorne" class="h-6 opacity-50 hover:opacity-100 transition-opacity" />
+          <img src="img/companies/branch.png" alt="Branch" class="h-5 opacity-50 hover:opacity-100 transition-opacity" />
+          <img src="img/companies/federato.png" alt="Federato" class="h-5 opacity-50 hover:opacity-100 transition-opacity" />
+          <img src="img/companies/affinity.png" alt="Affinity" class="h-5 opacity-50 hover:opacity-100 transition-opacity" />
+          <img src="img/companies/vizai.svg" alt="Viz.ai" class="h-6 opacity-50 hover:opacity-100 transition-opacity" />
+          <img src="img/companies/bioage.png" alt="BioAge" class="h-6 opacity-50 hover:opacity-100 transition-opacity" />
+          <img src="img/companies/cardless.png" alt="Cardless" class="h-5 opacity-50 hover:opacity-100 transition-opacity" />
+          <!-- Duplicate for seamless loop -->
+          <img src="img/companies/doordash.svg" alt="" class="h-7 opacity-50 hover:opacity-100 transition-opacity" aria-hidden="true" />
+          <img src="img/companies/gusto.png" alt="" class="h-6 opacity-50 hover:opacity-100 transition-opacity" aria-hidden="true" />
+          <img src="img/companies/vanta.svg" alt="" class="h-5 opacity-50 hover:opacity-100 transition-opacity" aria-hidden="true" />
+          <img src="img/companies/applovin.svg" alt="" class="h-6 opacity-50 hover:opacity-100 transition-opacity" aria-hidden="true" />
+          <img src="img/companies/soundhound.svg" alt="" class="h-6 opacity-50 hover:opacity-100 transition-opacity" aria-hidden="true" />
+          <img src="img/companies/guardant.png" alt="" class="h-5 opacity-50 hover:opacity-100 transition-opacity" aria-hidden="true" />
+          <img src="img/companies/aurora-solar.png" alt="" class="h-6 opacity-50 hover:opacity-100 transition-opacity" aria-hidden="true" />
+          <img src="img/companies/windborne.svg" alt="" class="h-6 opacity-50 hover:opacity-100 transition-opacity" aria-hidden="true" />
+          <img src="img/companies/branch.png" alt="" class="h-5 opacity-50 hover:opacity-100 transition-opacity" aria-hidden="true" />
+          <img src="img/companies/federato.png" alt="" class="h-5 opacity-50 hover:opacity-100 transition-opacity" aria-hidden="true" />
+          <img src="img/companies/affinity.png" alt="" class="h-5 opacity-50 hover:opacity-100 transition-opacity" aria-hidden="true" />
+          <img src="img/companies/vizai.svg" alt="" class="h-6 opacity-50 hover:opacity-100 transition-opacity" aria-hidden="true" />
+          <img src="img/companies/bioage.png" alt="" class="h-6 opacity-50 hover:opacity-100 transition-opacity" aria-hidden="true" />
+          <img src="img/companies/cardless.png" alt="" class="h-5 opacity-50 hover:opacity-100 transition-opacity" aria-hidden="true" />
+        </div>
+      </section>
+
+      <!-- ═══ THE PEAR DIFFERENCE ═══ -->
+      <section class="py-24 md:py-32 lg:py-40" id="difference">
+        <div class="max-w-7xl mx-auto px-6">
+          <div class="max-w-3xl mb-20" data-animate="fade-up">
+            <p class="overline mb-4">The Pear difference</p>
+            <h2 class="text-display mb-6">
+              Other VCs write checks.<br />
+              <span class="italic">We build alongside you.</span>
+            </h2>
+            <p class="text-body-lg text-stone leading-relaxed">
+              Pear is the most founder-embedded venture firm in the Valley. Our partners have
+              founded 13 companies. Our team includes operators with exits to Cisco, Instacart,
+              and Medium. We don't advise from the sidelines &mdash; we get in the trenches.
+            </p>
+          </div>
+
+          <!-- Stats row -->
+          <div class="grid grid-cols-2 lg:grid-cols-4 gap-6 mb-20" data-animate="fade-up" data-delay="100">
+            <div class="text-center lg:text-left">
+              <p class="stat-number text-pear-dark">$300B+</p>
+              <p class="text-caption text-stone mt-2">Combined portfolio value</p>
+            </div>
+            <div class="text-center lg:text-left">
+              <p class="stat-number">200+</p>
+              <p class="text-caption text-stone mt-2">Companies seeded</p>
+            </div>
+            <div class="text-center lg:text-left">
+              <p class="stat-number">7</p>
+              <p class="text-caption text-stone mt-2">Unicorns created</p>
+            </div>
+            <div class="text-center lg:text-left">
+              <p class="stat-number">3</p>
+              <p class="text-caption text-stone mt-2">IPOs (DASH, APP, GH)</p>
+            </div>
+          </div>
+
+          <!-- Three pillars with real photos -->
+          <div class="grid md:grid-cols-3 gap-8" data-animate="fade-up" data-delay="200">
+            <article class="group">
+              <div class="rounded-2xl overflow-hidden mb-6 aspect-[3/2] photo-hover">
+                <img
+                  src="img/pearx/capital.jpg"
+                  alt="Founders working together at Pear"
+                  class="w-full h-full object-cover"
+                  loading="lazy"
+                />
+              </div>
+              <h3 class="text-heading mb-3">From $0 to $1M ARR</h3>
+              <p class="text-body text-stone leading-relaxed">
+                We help you find your first 10 customers, close your first deal, and build the
+                sales motion that gets you to a million in revenue. This is the hardest part &mdash;
+                and where most VCs disappear.
+              </p>
+            </article>
+
+            <article class="group">
+              <div class="rounded-2xl overflow-hidden mb-6 aspect-[3/2] photo-hover">
+                <img
+                  src="img/hero/pear-studio.jpg"
+                  alt="Pear Studio workspace"
+                  class="w-full h-full object-cover"
+                  loading="lazy"
+                />
+              </div>
+              <h3 class="text-heading mb-3">A team, not just a check</h3>
+              <p class="text-body text-stone leading-relaxed">
+                Dedicated recruiter. Fundraising coach. GTM strategist. Pear Studio workspace
+                in SF and Menlo Park. You get an operating team that's as invested as you are.
+              </p>
+            </article>
+
+            <article class="group">
+              <div class="rounded-2xl overflow-hidden mb-6 aspect-[3/2] photo-hover">
+                <img
+                  src="img/pearx/camp-pear.jpg"
+                  alt="Camp Pear retreat"
+                  class="w-full h-full object-cover"
+                  loading="lazy"
+                />
+              </div>
+              <h3 class="text-heading mb-3">For the entire journey</h3>
+              <p class="text-body text-stone leading-relaxed">
+                We don't disappear after 3 months. We stay involved through every fundraise,
+                every key hire, every pivot, every board meeting. DoorDash. Gusto. Vanta.
+                We were there from day zero.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══ PEARX SPOTLIGHT ═══ -->
+      <section class="bg-forest text-cream py-24 md:py-32 lg:py-40" id="pearx">
+        <div class="max-w-7xl mx-auto px-6">
+          <div class="grid lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+            <!-- Left: Image -->
+            <div class="lg:col-span-5" data-animate="fade-up">
+              <div class="rounded-3xl overflow-hidden photo-hover">
+                <img
+                  src="img/pearx/demo-day-2.jpg"
+                  alt="PearX Demo Day"
+                  class="w-full aspect-[4/3] object-cover"
+                  loading="lazy"
+                />
+              </div>
+            </div>
+
+            <!-- Right: Content -->
+            <div class="lg:col-span-7" data-animate="fade-up" data-delay="100">
+              <p class="overline-light mb-4">PearX Accelerator</p>
+              <h2 class="text-display text-cream mb-6">
+                12 weeks that compress<br />
+                <span class="italic text-pear">years of learning.</span>
+              </h2>
+              <p class="text-body-lg text-sage leading-relaxed mb-8">
+                PearX is an exclusive, small-batch accelerator for pre-seed teams. ~20 companies
+                per cohort, in-person in the SF Bay Area, with partner-level mentorship and a
+                founder community that lasts a lifetime.
+              </p>
+
+              <!-- Stats -->
+              <div class="grid grid-cols-2 gap-6 mb-10">
+                <div>
+                  <p class="font-display text-3xl lg:text-4xl text-pear">$250K&ndash;$2M</p>
+                  <p class="text-caption text-sage mt-1">Investment per company</p>
+                </div>
+                <div>
+                  <p class="font-display text-3xl lg:text-4xl text-cream">&lt;1%</p>
+                  <p class="text-caption text-sage mt-1">Acceptance rate</p>
+                </div>
+                <div>
+                  <p class="font-display text-3xl lg:text-4xl text-cream">90%</p>
+                  <p class="text-caption text-sage mt-1">Go on to raise from top VCs</p>
+                </div>
+                <div>
+                  <p class="font-display text-3xl lg:text-4xl text-cream">15+</p>
+                  <p class="text-caption text-sage mt-1">Companies valued $100M+</p>
+                </div>
+              </div>
+
+              <div class="flex flex-wrap gap-4">
+                <a href="pearx.html" class="btn-primary">
+                  Learn about PearX
+                  <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                  </svg>
+                </a>
+                <a href="#apply" class="btn-outline-light">Apply now</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══ TESTIMONIALS ═══ -->
+      <section class="py-24 md:py-32 lg:py-40" id="founders">
+        <div class="max-w-7xl mx-auto px-6">
+          <div class="max-w-3xl mb-16" data-animate="fade-up">
+            <p class="overline mb-4">Founder stories</p>
+            <h2 class="text-display">
+              Don't take our word for it.
+            </h2>
+          </div>
+
+          <div class="grid lg:grid-cols-12 gap-8" data-animate="fade-up" data-delay="100">
+            <!-- Featured quote -->
+            <article class="lg:col-span-7 bg-forest rounded-3xl p-8 lg:p-12 text-cream relative overflow-hidden">
+              <span class="font-display text-[8rem] text-pear/20 absolute -top-4 -left-2 leading-none select-none" aria-hidden="true">&ldquo;</span>
+              <div class="relative z-10">
+                <p class="font-display text-2xl lg:text-3xl italic text-cream leading-snug mb-8">
+                  The Pear team has always been first and foremost to bet on the people.
+                  They were there before we had anything &mdash; before revenue, before product-market
+                  fit, before anyone else believed.
+                </p>
+                <div class="flex items-center gap-4">
+                  <div>
+                    <p class="font-semibold text-cream">Tony Xu</p>
+                    <p class="text-caption text-sage">Co-Founder & CEO, DoorDash</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Side quotes -->
+            <div class="lg:col-span-5 flex flex-col gap-6">
+              <article class="bg-sand rounded-2xl p-6 lg:p-8">
+                <span class="font-display text-5xl text-pear leading-none select-none" aria-hidden="true">&ldquo;</span>
+                <p class="font-display text-lg italic text-charcoal leading-snug -mt-2 mb-5">
+                  Pear helped us sharpen our story and prepare for real investor meetings.
+                  That preparation changed the entire process for us.
+                </p>
+                <div>
+                  <p class="text-caption font-semibold text-charcoal">Xiling Shen</p>
+                  <p class="text-caption text-stone">CEO, Xilis</p>
+                </div>
+              </article>
+
+              <article class="bg-sand rounded-2xl p-6 lg:p-8">
+                <span class="font-display text-5xl text-pear leading-none select-none" aria-hidden="true">&ldquo;</span>
+                <p class="font-display text-lg italic text-charcoal leading-snug -mt-2 mb-5">
+                  We moved faster on key hiring decisions because Pear had a clear process and
+                  relevant operator introductions from week one.
+                </p>
+                <div>
+                  <p class="text-caption font-semibold text-charcoal">Sami Tellatin</p>
+                  <p class="text-caption text-stone">Co-Founder & COO, Pathlight</p>
+                </div>
+              </article>
+
+              <article class="bg-sand rounded-2xl p-6 lg:p-8">
+                <span class="font-display text-5xl text-pear leading-none select-none" aria-hidden="true">&ldquo;</span>
+                <p class="font-display text-lg italic text-charcoal leading-snug -mt-2 mb-5">
+                  The team stayed engaged across fundraising, hiring, and GTM. We always
+                  had a sparring partner for the hard decisions.
+                </p>
+                <div>
+                  <p class="text-caption font-semibold text-charcoal">William Ross</p>
+                  <p class="text-caption text-stone">CEO & Co-Founder, Federato</p>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- Press logos -->
+          <div class="mt-16 pt-12 border-t border-warm-gray" data-animate="fade-in" data-delay="200">
+            <p class="overline mb-6">As featured in</p>
+            <div class="flex flex-wrap items-center gap-10">
+              <img src="img/press/forbes.png" alt="Forbes" class="h-6 press-logo" loading="lazy" />
+              <img src="img/press/wsj.png" alt="Wall Street Journal" class="h-7 press-logo" loading="lazy" />
+              <img src="img/press/axios.png" alt="Axios" class="h-6 press-logo" loading="lazy" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══ TEAM PREVIEW ═══ -->
+      <section class="py-24 md:py-32 lg:py-40 bg-sand" id="team">
+        <div class="max-w-7xl mx-auto px-6">
+          <div class="grid lg:grid-cols-12 gap-12 items-start">
+            <!-- Left: Copy -->
+            <div class="lg:col-span-5" data-animate="fade-up">
+              <p class="overline mb-4">Our team</p>
+              <h2 class="text-display mb-6">
+                Investors who've been<br />
+                <span class="italic">in the founder's seat.</span>
+              </h2>
+              <p class="text-body-lg text-stone leading-relaxed mb-8">
+                Every Pear partner was an operator first. We've built products, closed deals, hired
+                teams, and navigated the chaos of early-stage companies. We bring that experience
+                to every founder we back.
+              </p>
+              <a
+                href="team.html"
+                class="text-caption font-semibold text-charcoal no-underline hover:text-pine transition-colors inline-flex items-center gap-2"
+              >
+                Meet the full team
+                <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                </svg>
+              </a>
+            </div>
+
+            <!-- Right: Photo grid -->
+            <div class="lg:col-span-7" data-animate="fade-up" data-delay="150">
+              <div class="grid grid-cols-3 gap-3">
+                <article class="group">
+                  <div class="rounded-2xl overflow-hidden aspect-[3/4] photo-hover mb-3">
+                    <img src="img/team/mar-hershenson.jpg" alt="Mar Hershenson" class="w-full h-full object-cover" loading="lazy" />
+                  </div>
+                  <p class="text-caption font-semibold text-charcoal">Mar Hershenson</p>
+                  <p class="text-overline text-stone">Founding Managing Partner</p>
+                </article>
+
+                <article class="group">
+                  <div class="rounded-2xl overflow-hidden aspect-[3/4] photo-hover mb-3">
+                    <img src="img/team/pejman-nozad.jpg" alt="Pejman Nozad" class="w-full h-full object-cover" loading="lazy" />
+                  </div>
+                  <p class="text-caption font-semibold text-charcoal">Pejman Nozad</p>
+                  <p class="text-overline text-stone">Founding Managing Partner</p>
+                </article>
+
+                <article class="group">
+                  <div class="rounded-2xl overflow-hidden aspect-[3/4] photo-hover mb-3">
+                    <img src="img/team/ajay-kamat.jpg" alt="Ajay Kamat" class="w-full h-full object-cover" loading="lazy" />
+                  </div>
+                  <p class="text-caption font-semibold text-charcoal">Ajay Kamat</p>
+                  <p class="text-overline text-stone">Partner</p>
+                </article>
+
+                <article class="group">
+                  <div class="rounded-2xl overflow-hidden aspect-[3/4] photo-hover mb-3">
+                    <img src="img/team/eddie-eltoukhy.jpg" alt="Eddie Eltoukhy" class="w-full h-full object-cover" loading="lazy" />
+                  </div>
+                  <p class="text-caption font-semibold text-charcoal">Eddie Eltoukhy</p>
+                  <p class="text-overline text-stone">Partner</p>
+                </article>
+
+                <article class="group">
+                  <div class="rounded-2xl overflow-hidden aspect-[3/4] photo-hover mb-3">
+                    <img src="img/team/pepe-agell.jpg" alt="Pepe Agell" class="w-full h-full object-cover" loading="lazy" />
+                  </div>
+                  <p class="text-caption font-semibold text-charcoal">Pepe Agell</p>
+                  <p class="text-overline text-stone">Partner</p>
+                </article>
+
+                <article class="group">
+                  <div class="rounded-2xl overflow-hidden aspect-[3/4] photo-hover mb-3">
+                    <img src="img/team/annie-ta.png" alt="Annie Ta" class="w-full h-full object-cover" loading="lazy" />
+                  </div>
+                  <p class="text-caption font-semibold text-charcoal">Annie Ta</p>
+                  <p class="text-overline text-stone">Partner & Founder Ecosystem</p>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══ APPLY CTA ═══ -->
+      <section class="bg-forest text-cream py-24 md:py-32 lg:py-40 relative overflow-hidden" id="apply">
+        <div class="absolute inset-0 bg-gradient-to-br from-forest via-forest to-pine opacity-80"></div>
+
+        <div class="max-w-7xl mx-auto px-6 relative z-10">
+          <div class="max-w-3xl mx-auto text-center">
+            <p class="overline-light mb-5" data-animate="fade-up">Start building with Pear</p>
+
+            <h2 class="text-display-hero text-cream mb-6" data-animate="fade-up" data-delay="100">
+              It's never too early<br />to apply.
+            </h2>
+
+            <p
+              class="text-body-lg text-sage max-w-xl mx-auto mb-10 leading-relaxed"
+              data-animate="fade-up"
+              data-delay="200"
+            >
+              We fund companies with no revenue, no product, or no fully baked idea. If
+              you're building something ambitious at pre-seed or seed, we want to hear from you.
+            </p>
+
+            <div class="flex flex-wrap justify-center gap-4 mb-8" data-animate="fade-up" data-delay="300">
+              <a href="#" class="btn-primary">
+                Apply to PearX S26
+                <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                </svg>
+              </a>
+              <a href="#" class="btn-outline-light">Share your deck</a>
+            </div>
+
+            <div class="space-y-2" data-animate="fade-in" data-delay="400">
+              <p class="text-caption text-sage">
+                Prefer email? Reach us at
+                <a href="mailto:founders@pear.vc" class="text-cream underline underline-offset-2 hover:text-pear transition-colors">founders@pear.vc</a>
+              </p>
+              <p class="text-caption text-sage/60">
+                S26 early deadline: February 22, 2026
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ═══ Footer ═══ -->
+    <footer class="bg-forest text-sage border-t border-pine">
+      <div class="max-w-7xl mx-auto px-6 py-12">
+        <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-8">
+          <div>
+            <img src="img/pear-logo-footer.svg" alt="Pear VC" class="h-6 mb-2" />
+            <p class="text-caption text-sage">San Francisco & Menlo Park</p>
+          </div>
+
+          <nav class="flex flex-wrap gap-6" aria-label="Footer">
+            <a href="pearx.html" class="text-caption text-sage no-underline hover:text-cream transition-colors">PearX</a>
+            <a href="companies.html" class="text-caption text-sage no-underline hover:text-cream transition-colors">Companies</a>
+            <a href="team.html" class="text-caption text-sage no-underline hover:text-cream transition-colors">Team</a>
+            <a href="#apply" class="text-caption text-sage no-underline hover:text-cream transition-colors">Apply</a>
+          </nav>
+
+          <p class="text-caption text-sage/60">&copy; 2026 Pear VC. From zero to one, and beyond.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/animations.js"></script>
+  </body>
+</html>
